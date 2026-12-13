@@ -21,6 +21,7 @@ import secure_bot  # noqa: E402
 DEFAULT_ACCESS_CODE = secure_bot.ACCESS_CODE
 DEFAULT_ACCESS_HOURS = secure_bot.ACCESS_HOURS
 
+EXPECTED_START_MESSAGE = "🔐 Botga kirish uchun kodni kiriting."
 EXPECTED_LOGIN_MESSAGE = (
     "✅ Muvaffaqiyatli kirdingiz!\n\n"
     "Bot 2 soat faol.\n"
@@ -52,6 +53,12 @@ class SecureSessionTests(unittest.TestCase):
         secure_bot.SESSIONS.clear()
         secure_bot.ACCESS_CODE = "2009"
         secure_bot.ACCESS_HOURS = 2.0
+
+    def test_start_prompt_does_not_expose_access_code(self):
+        message = FakeMessage("/start")
+        run_async(secure_bot.start(message))
+        self.assertEqual(message.answers, [EXPECTED_START_MESSAGE])
+        self.assertNotIn(secure_bot.ACCESS_CODE, message.answers[0])
 
     def test_login_message_is_exact_and_session_last_two_hours(self):
         message = FakeMessage("2009")
