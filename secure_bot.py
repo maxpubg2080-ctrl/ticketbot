@@ -7,15 +7,14 @@ from aiogram.filters import CommandStart
 from aiogram.exceptions import TelegramConflictError
 from aiogram.types import FSInputFile
 
-# main.py is NOT modified.
-# We import only its existing PDF/data functions.
+# Reuse the existing PDF/data functions from main.py.
 import main as pdfapp
 
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "").strip()
 if not BOT_TOKEN:
     raise RuntimeError("BOT_TOKEN Environment Variable topilmadi.")
 
-ACCESS_CODE = os.environ.get("ACCESS_CODE", "2008").strip()
+ACCESS_CODE = os.environ.get("ACCESS_CODE", "2009").strip()
 
 try:
     ACCESS_HOURS = float(os.environ.get("ACCESS_HOURS", "2"))
@@ -69,14 +68,14 @@ async def handle_text(message: types.Message):
     user_id = message.from_user.id
     text = (message.text or "").strip()
 
-    # 2009 always starts/restarts a fresh 2-hour session.
+    # The configured access code starts/restarts a fresh session.
     if text == ACCESS_CODE:
         open_session(user_id)
         await message.answer(
             "✅ Muvaffaqiyatli kirdingiz!\n\n"
             f"Bot {ACCESS_HOURS:g} soat faol.\n"
             "Endi ma'lumot yuborishingiz mumkin.\n\n"
-            "Muddat tugagach yana 2009 kodini kiriting."
+            "Muddat tugagach yana kod kiriting."
         )
         return
 
@@ -114,6 +113,7 @@ async def handle_text(message: types.Message):
 
 async def run():
     await bot.delete_webhook(drop_pending_updates=False)
+    asyncio.create_task(pdfapp.keepalive_loop())
 
     while True:
         try:

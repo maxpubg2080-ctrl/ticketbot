@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Runtime-generated logo/PDF caches
+*_clean.png
+centrum_air_logo.png
+centrum_air_logo.jpg
+centrum_air_logo.webp
+confirmation_*.pdf
+*.overlay.pdf

@@ -18,6 +18,7 @@ from reportlab.lib.utils import ImageReader
 from PIL import Image, ImageChops
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
+from airline_logos import find_airline_logo
 
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -117,17 +118,23 @@ LOGO_URLS = {
 
 def normalize_airline(name: str) -> str:
     n = " ".join(name.lower().strip().split())
-    if "fly" in n and "khiva" in n:
+    if n in {"air astana", "airastana", "astana", "kc", "kzr"} or "air astana" in n:
+        return "air astana"
+    if n in {"air cairo", "aircairo", "sm", "msc"} or "air cairo" in n:
+        return "air cairo"
+    if ("fly" in n and "khiva" in n) or n in {"2u", "fkh"}:
         return "fly khiva"
     if "centrum" in n:
         return "centrum air"
-    if "uzbekistan" in n or "uzairways" in n or n == "hy":
+    if "uzbekistan" in n or "uzairways" in n or n in {"hy", "uzb"}:
         return "uzbekistan airways"
     return n
 
 
 def logo_key(name: str):
     n = normalize_airline(name)
+    if n in {"air astana", "air cairo"}:
+        return n
     if "fly khiva" == n:
         return "fly khiva"
     if "centrum" in n:
@@ -140,7 +147,11 @@ def logo_key(name: str):
 def find_local_logo(name: str):
     n = normalize_airline(name)
     candidates = []
-    if n == "fly khiva":
+    if n == "air astana":
+        candidates = ["airastana.png"]
+    elif n == "air cairo":
+        candidates = ["aircairo.png"]
+    elif n == "fly khiva":
         candidates = ["flykhiva.png", "fly_khiva.png"]
     elif n == "centrum air":
         # Do not use any old/local centrum_new.png files: earlier versions
@@ -155,7 +166,7 @@ def find_local_logo(name: str):
     return None
 
 
-def get_logo(name: str):
+def get_logo(name: str, flight_code: str = ""):
     local = find_local_logo(name)
     if local:
         return local
@@ -163,7 +174,7 @@ def get_logo(name: str):
     key = logo_key(name)
     url = LOGO_URLS.get(key)
     if not url:
-        return None
+        return find_airline_logo(name, flight_code)
 
     cache_name = {
         "fly khiva": "flykhiva.png",
@@ -172,7 +183,7 @@ def get_logo(name: str):
     }.get(key)
 
     if not cache_name:
-        return None
+        return find_airline_logo(name, flight_code)
 
     out = BASE_DIR / cache_name
     try:
@@ -181,7 +192,7 @@ def get_logo(name: str):
         out.write_bytes(r.content)
         return out
     except Exception:
-        return None
+        return find_airline_logo(name, flight_code)
 
 
 # Maximum logo bounding boxes (width, height), points.
@@ -190,6 +201,8 @@ LOGO_SIZE_TOP = {
     "uzbekistan airways": (128, 30),
     "centrum air": (132, 29),
     "fly khiva": (132, 30),
+    "air astana": (132, 30),
+    "air cairo": (132, 30),
 }
 LOGO_SIZE_BOTTOM = {
     # Bottom logos sit a little lower and slightly shorter vertically so the
@@ -197,6 +210,8 @@ LOGO_SIZE_BOTTOM = {
     "uzbekistan airways": (100, 21),
     "centrum air": (102, 19),
     "fly khiva": (104, 22),
+    "air astana": (104, 23),
+    "air cairo": (104, 23),
 }
 
 
@@ -354,7 +369,7 @@ def make_overlay(data, overlay_path: Path):
     # only the logo slot is covered and replaced here.
     c.setFillColorRGB(1, 1, 1)
     c.rect(382, H - 68, 172, 47, stroke=0, fill=1)
-    logo = get_logo(data["airline"])
+    logo = get_logo(data["airline"], data["flight_code"])
     if logo:
         try:
             max_w, max_h = LOGO_SIZE_TOP.get(logo_key(data["airline"]), (130, 30))
