@@ -14,6 +14,8 @@ os.environ["BOT_TOKEN"] = "123456789:" + "A" * 35
 os.environ["PORT"] = "0"
 os.environ.pop("ACCESS_CODE", None)
 os.environ.pop("ACCESS_HOURS", None)
+os.environ.pop("UPSTASH_REDIS_REST_URL", None)
+os.environ.pop("UPSTASH_REDIS_REST_TOKEN", None)
 
 import main as pdfapp  # noqa: E402
 import secure_bot  # noqa: E402
@@ -44,6 +46,17 @@ class FakeMessage:
         self.documents.append((document, caption))
 
 
+class FakeResponse:
+    def __init__(self, payload):
+        self.payload = payload
+
+    def raise_for_status(self):
+        return None
+
+    def json(self):
+        return self.payload
+
+
 def run_async(awaitable):
     return asyncio.run(awaitable)
 
@@ -51,8 +64,10 @@ def run_async(awaitable):
 class SecureSessionTests(unittest.TestCase):
     def setUp(self):
         secure_bot.SESSIONS.clear()
-        secure_bot.ACCESS_CODE = "2009"
+        secure_bot.ACCESS_CODE = "2008"
         secure_bot.ACCESS_HOURS = 2.0
+        secure_bot.UPSTASH_URL = ""
+        secure_bot.UPSTASH_TOKEN = ""
 
     def test_start_prompt_does_not_expose_access_code(self):
         message = FakeMessage("/start")
@@ -61,13 +76,13 @@ class SecureSessionTests(unittest.TestCase):
         self.assertNotIn(secure_bot.ACCESS_CODE, message.answers[0])
 
     def test_login_message_is_exact_and_session_last_two_hours(self):
-        message = FakeMessage("2009")
+        message = FakeMessage("2008")
         before = datetime.now(timezone.utc)
         run_async(secure_bot.handle_text(message))
         after = datetime.now(timezone.utc)
 
         self.assertEqual(message.answers, [EXPECTED_LOGIN_MESSAGE])
-        self.assertNotIn("2009", message.answers[0])
+        self.assertNotIn("2008", message.answers[0])
         self.assertTrue(secure_bot.session_active(1001))
         expiry = secure_bot.SESSIONS[1001]
         self.assertGreaterEqual(expiry, before + timedelta(hours=2))
@@ -77,7 +92,7 @@ class SecureSessionTests(unittest.TestCase):
         user_id = 1001
         secure_bot.SESSIONS[user_id] = datetime.now(timezone.utc) + timedelta(minutes=5)
         old_expiry = secure_bot.SESSIONS[user_id]
-        run_async(secure_bot.handle_text(FakeMessage("2009", user_id)))
+        run_async(secure_bot.handle_text(FakeMessage("2008", user_id)))
         self.assertGreater(secure_bot.SESSIONS[user_id], old_expiry + timedelta(hours=1))
 
     def test_expired_session_is_removed_and_requires_code(self):
@@ -90,6 +105,12 @@ class SecureSessionTests(unittest.TestCase):
         self.assertNotIn(user_id, secure_bot.SESSIONS)
         build_pdf.assert_not_called()
 
+    def test_old_2009_code_is_not_accepted(self):
+        message = FakeMessage("2009")
+        run_async(secure_bot.handle_text(message))
+        self.assertEqual(message.answers, ["🔐 Avval kodni kiriting."])
+        self.assertFalse(secure_bot.session_active(1001))
+
     def test_unauthorized_ticket_data_does_not_generate_pdf(self):
         message = FakeMessage("11 lines\n" * 11, user_id=2002)
         with patch.object(secure_bot.pdfapp, "build_pdf") as build_pdf:
@@ -97,10 +118,81 @@ class SecureSessionTests(unittest.TestCase):
         self.assertEqual(message.answers, ["🔐 Avval kodni kiriting."])
         build_pdf.assert_not_called()
 
+    def test_upstash_session_survives_restart_until_original_expiry(self):
+        user_id = 4040
+        remote = {}
+        calls = []
+        secure_bot.UPSTASH_URL = "https://sessions.example.upstash.io"
+        secure_bot.UPSTASH_TOKEN = "test-secret-token"
+
+        def fake_post(url, headers, json, timeout):
+            self.assertEqual(url, secure_bot.UPSTASH_URL)
+            self.assertEqual(
+                headers, {"Authorization": "Bearer test-secret-token"}
+            )
+            self.assertEqual(timeout, 5)
+            calls.append(json)
+            if json[0] == "SET":
+                self.assertEqual(json[3], "EX")
+                remote[json[1]] = (json[2], int(json[4]))
+                return FakeResponse({"result": "OK"})
+            if json[0] == "GET":
+                item = remote.get(json[1])
+                return FakeResponse({"result": item[0] if item else None})
+            raise AssertionError(json)
+
+        with patch.object(secure_bot.requests, "post", side_effect=fake_post):
+            login = FakeMessage("2008", user_id)
+            run_async(secure_bot.handle_text(login))
+            self.assertEqual(login.answers, [EXPECTED_LOGIN_MESSAGE])
+            original_expiry = secure_bot.SESSIONS[user_id]
+            key = secure_bot._session_key(user_id)
+            self.assertEqual(remote[key][1], 7200)
+
+            # Simulate a Render restart/deploy: local RAM is empty, Upstash is not.
+            secure_bot.SESSIONS.clear()
+            start = FakeMessage("/start", user_id)
+            run_async(secure_bot.start(start))
+
+        self.assertEqual(
+            start.answers,
+            [
+                "✅ Siz allaqachon tizimga kirgansiz.\n\n"
+                "Endi 11 qator ma'lumot yuboring."
+            ],
+        )
+        self.assertEqual(secure_bot.SESSIONS[user_id], original_expiry)
+        self.assertEqual([call[0] for call in calls], ["SET", "GET"])
+        self.assertNotIn("test-secret-token", key)
+
+        # Normal messages use the in-memory cache and do not spend REST calls.
+        with patch.object(secure_bot.requests, "post") as post:
+            self.assertTrue(secure_bot.session_active(user_id))
+            post.assert_not_called()
+
+    def test_upstash_expired_session_still_requires_code(self):
+        user_id = 5050
+        secure_bot.UPSTASH_URL = "https://sessions.example.upstash.io"
+        secure_bot.UPSTASH_TOKEN = "test-secret-token"
+        expired = datetime.now(timezone.utc) - timedelta(seconds=1)
+
+        def fake_post(url, headers, json, timeout):
+            if json[0] == "GET":
+                return FakeResponse({"result": str(expired.timestamp())})
+            raise AssertionError(json)
+
+        with patch.object(secure_bot.requests, "post", side_effect=fake_post):
+            self.assertFalse(secure_bot.session_active(user_id))
+            message = FakeMessage("/start", user_id)
+            run_async(secure_bot.start(message))
+
+        self.assertEqual(message.answers, [EXPECTED_START_MESSAGE])
+        self.assertNotIn(user_id, secure_bot.SESSIONS)
+
     def test_worker_starts_secure_bot_with_matching_default_code(self):
         procfile = (Path(pdfapp.BASE_DIR) / "Procfile.txt").read_text().strip()
         self.assertEqual(procfile, "worker: python secure_bot.py")
-        self.assertEqual(DEFAULT_ACCESS_CODE, "2009")
+        self.assertEqual(DEFAULT_ACCESS_CODE, "2008")
         self.assertEqual(DEFAULT_ACCESS_HOURS, 2.0)
 
 

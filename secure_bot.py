@@ -1,7 +1,9 @@
 import asyncio
+import math
 import os
 from datetime import datetime, timedelta, timezone
 
+import requests
 from aiogram import Bot, Dispatcher, F, types
 from aiogram.filters import CommandStart
 from aiogram.exceptions import TelegramConflictError
@@ -14,31 +16,112 @@ BOT_TOKEN = os.environ.get("BOT_TOKEN", "").strip()
 if not BOT_TOKEN:
     raise RuntimeError("BOT_TOKEN Environment Variable topilmadi.")
 
-ACCESS_CODE = os.environ.get("ACCESS_CODE", "2009").strip()
+ACCESS_CODE = os.environ.get("ACCESS_CODE", "2008").strip()
 
 try:
     ACCESS_HOURS = float(os.environ.get("ACCESS_HOURS", "2"))
 except ValueError:
     ACCESS_HOURS = 2.0
 
+# Render's local filesystem and RAM are ephemeral. When these two variables are
+# configured, session expiries also live in durable Upstash storage so a deploy,
+# restart or another new app instance does not log users out before two hours.
+UPSTASH_URL = os.environ.get("UPSTASH_REDIS_REST_URL", "").strip().rstrip("/")
+UPSTASH_TOKEN = os.environ.get("UPSTASH_REDIS_REST_TOKEN", "").strip()
+if bool(UPSTASH_URL) != bool(UPSTASH_TOKEN):
+    raise RuntimeError(
+        "UPSTASH_REDIS_REST_URL va UPSTASH_REDIS_REST_TOKEN birga berilishi kerak."
+    )
+if UPSTASH_URL and not UPSTASH_URL.startswith("https://"):
+    raise RuntimeError("UPSTASH_REDIS_REST_URL https:// bilan boshlanishi kerak.")
+
+BOT_ID = BOT_TOKEN.split(":", 1)[0]
+SESSION_KEY_PREFIX = f"ticketbot:{BOT_ID}:session:"
 SESSIONS = {}
 
 
+class SessionStoreError(Exception):
+    pass
+
+
+def _session_key(user_id: int) -> str:
+    return f"{SESSION_KEY_PREFIX}{int(user_id)}"
+
+
+def _upstash_command(*parts):
+    if not UPSTASH_URL:
+        return None
+    response = requests.post(
+        UPSTASH_URL,
+        headers={"Authorization": f"Bearer {UPSTASH_TOKEN}"},
+        json=[str(part) for part in parts],
+        timeout=5,
+    )
+    response.raise_for_status()
+    payload = response.json()
+    if not isinstance(payload, dict):
+        raise SessionStoreError("Upstash javobi noto'g'ri.")
+    if payload.get("error"):
+        raise SessionStoreError(str(payload["error"])[:200])
+    return payload.get("result")
+
+
+def _report_store_error(action: str, exc: Exception):
+    detail = str(exc) if isinstance(exc, SessionStoreError) else type(exc).__name__
+    print(f"SESSION STORE {action} ERROR: {detail}")
+
+
 def session_active(user_id: int) -> bool:
+    now = datetime.now(timezone.utc)
     expiry = SESSIONS.get(user_id)
-    if expiry is None:
-        return False
-
-    if datetime.now(timezone.utc) >= expiry:
+    if expiry is not None:
+        if now < expiry:
+            return True
         SESSIONS.pop(user_id, None)
+
+    if not UPSTASH_URL:
         return False
 
+    # A local cache miss can simply mean Render restarted or deployed. Restore
+    # the original expiry from Upstash instead of asking for the code again.
+    try:
+        stored = _upstash_command("GET", _session_key(user_id))
+    except Exception as exc:
+        _report_store_error("GET", exc)
+        return False
+
+    if stored is None:
+        return False
+    try:
+        expiry = datetime.fromtimestamp(float(stored), tz=timezone.utc)
+    except (TypeError, ValueError, OverflowError, OSError):
+        return False
+
+    if now >= expiry:
+        return False
+
+    SESSIONS[user_id] = expiry
     return True
 
 
 def open_session(user_id: int):
-    expiry = datetime.now(timezone.utc) + timedelta(hours=ACCESS_HOURS)
+    now = datetime.now(timezone.utc)
+    expiry = now + timedelta(hours=ACCESS_HOURS)
     SESSIONS[user_id] = expiry
+
+    if UPSTASH_URL:
+        ttl_seconds = max(1, math.ceil((expiry - now).total_seconds()))
+        try:
+            _upstash_command(
+                "SET",
+                _session_key(user_id),
+                str(expiry.timestamp()),
+                "EX",
+                ttl_seconds,
+            )
+        except Exception as exc:
+            _report_store_error("SET", exc)
+
     return expiry
 
 
@@ -117,6 +200,10 @@ async def run():
             print("SECURE BOT IS RUNNING")
             print("ACCESS CODE:", ACCESS_CODE)
             print("ACCESS HOURS:", ACCESS_HOURS)
+            if UPSTASH_URL:
+                print("SESSION STORE: Upstash persistent sessions enabled")
+            else:
+                print("SESSION STORE: memory only (restarts clear sessions)")
 
             await dp.start_polling(
                 bot,
