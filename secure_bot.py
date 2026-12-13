@@ -57,10 +57,7 @@ async def start(message: types.Message):
         )
         return
 
-    await message.answer(
-        "🔐 Botga kirish uchun kodni kiriting:\n\n"
-        "2009"
-    )
+    await message.answer("🔐 Botga kirish uchun kodni kiriting.")
 
 
 @dp.message(F.text)
