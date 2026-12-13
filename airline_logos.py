@@ -298,6 +298,15 @@ def resolve_airline(airline: str = "", flight_code: str = ""):
 @lru_cache(maxsize=4096)
 def find_airline_logo(airline: str = "", flight_code: str = "") -> Path | None:
     """Return a bundled PNG path, including code-only assets not in the catalog."""
+    airline_kind, airline_code = _code_from_airline_line(airline)
+    if airline_kind == "icao" and airline_code:
+        # A complete ICAO code/flight in the airline line has code semantics.
+        # Prefer its bundled asset so code-only files such as ITM.png and
+        # UNI.png are not shadowed by the shortened names Air ITM / UNI Air.
+        direct_path = LOGO_DIR / f"{airline_code}.png"
+        if direct_path.is_file():
+            return direct_path
+
     candidates = []
 
     record = resolve_airline(airline, flight_code)
@@ -307,9 +316,8 @@ def find_airline_logo(airline: str = "", flight_code: str = "") -> Path | None:
     kind, code = _code_from_flight(flight_code)
     if kind == "icao":
         candidates.append(code)
-    kind, code = _code_from_airline_line(airline)
-    if kind == "icao":
-        candidates.append(code)
+    if airline_kind == "icao":
+        candidates.append(airline_code)
 
     for icao in dict.fromkeys(candidates):
         if not _ICAO_RE.fullmatch(icao or ""):

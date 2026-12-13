@@ -116,6 +116,30 @@ class AirlineLogoLibraryTests(unittest.TestCase):
         self.assertIsNone(airline_logos.resolve_airline("China"))
         self.assertIsNone(airline_logos.find_airline_logo("../../etc/passwd"))
 
+    def test_every_bundled_icao_code_opens_its_own_logo(self):
+        logo_dir = airline_logos.LOGO_DIR
+        manifest = json.loads((logo_dir / "manifest.json").read_text(encoding="utf-8"))
+        for code in manifest["logos"]:
+            with self.subTest(code=code):
+                self.assertEqual(
+                    airline_logos.find_airline_logo(code),
+                    logo_dir / f"{code}.png",
+                )
+
+        # Full brand names still resolve normally; only bare codes/flights
+        # select the code-only ITM.png and UNI.png assets.
+        for code in ("ITM", "UNI"):
+            self.assertEqual(
+                airline_logos.find_airline_logo(f"{code}123"),
+                logo_dir / f"{code}.png",
+            )
+        self.assertEqual(
+            airline_logos.find_airline_logo("Air ITM"), logo_dir / "MQT.png"
+        )
+        self.assertEqual(
+            airline_logos.find_airline_logo("UNI Air"), logo_dir / "UIA.png"
+        )
+
     def test_dedicated_requested_logo_files_match_library(self):
         root = airline_logos.BASE_DIR
         self.assertEqual(

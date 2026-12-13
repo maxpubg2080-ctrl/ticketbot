@@ -1,0 +1,4005 @@
+BOTDA ISHLAYDIGAN BARCHA LOGOLAR — ODDIY RAQAMLANGAN RO‘YXAT
+
+Jami: 3 991 ta variant (3 090 ta nomli + 901 ta ICAO kodi bilan).
+Avval O‘zbekiston va alohida so‘ralgan kompaniyalar, keyin alifbo tartibida.
+Ishlatish: ma’lumot yuborishdagi 3-qatorga nomni yozing.
+Yonida «ICAO» yozilgan satrlarda aniq shu logo uchun faqat 3 harfli kodni alohida kiriting.
+Centrum Air’ni to‘liq «Centrum Air» deb yozing (C6/MFX My Freighter bilan umumiy).
+
+NOM BILAN CHAQIRILADIGANLAR — 1–3090
+
+1. Uzbekistan Airways
+2. Centrum Air
+3. Fly Khiva
+4. Qanot Sharq
+5. My Freighter
+6. Silk Avia
+7. Air Samarkand
+8. FlyOne Asia
+9. SpaceBee Airlines
+10. Air Astana
+11. Air Cairo
+12. 21 Air
+13. 224th Flight Unit
+14. 247 Jet Ltd
+15. 25only Aviation
+16. 2Excel Aviation
+17. 40-Mile Air
+18. 748 Air Services
+19. 9 Air
+20. A J Services
+21. A2 Jet Leasing
+22. AASANA
+23. Abaet
+24. Abakan Air
+25. Abakan-Avia
+26. ABC Aerolineas
+27. ABC Air Hungary
+28. Aboitiz Air
+29. ABS Jets
+30. ABSA - Aerolinhas Brasileiras
+31. Abu Dhabi Aviation
+32. ABX Air
+33. Academy Airlines
+34. Acass Ireland
+35. ACES Colombia
+36. ACM Air Charter
+37. Active Aero Charter
+38. Ada Air
+39. Adria Airways
+40. Advance Air Charters
+41. Advance Aviation Services
+42. Advanced Air
+43. Aegean Airlines
+44. Aer Lingus
+45. Aer Turas
+46. AerCaribe
+47. Aereos Limited
+48. Aeris Gestion
+49. Aerlineas Del Oeste
+50. Aero — ICAO: BLK
+51. Aero
+52. Aero Asahi Corporation
+53. Aero Aviation Centre Ltd.
+54. Aero Banobras
+55. Aero Benin
+56. Aero-Beta Flight Training
+57. Aero Business Charter
+58. Aero California
+59. Aero Charter Krifka
+60. Aero-Charter Ukraine
+61. Aero Club De Portugal
+62. Aero Condor Peru
+63. Aero Continente Dominicana
+64. Aero-Dienst
+65. Aero Dynamics
+66. Aero Dynamics — ICAO: DYN
+67. Aero Empresarial
+68. Aero Flight Service
+69. Aero International
+70. Aero JBR
+71. Aero K
+72. Aero Link Air Services S.L.
+73. Aero Mongolia
+74. Aero Nomad Airlines
+75. Aero Nova
+76. Aero-Pyrenees
+77. Aero-Rent
+78. Aero Services Executive
+79. Aero Servicios de Nuevo Laredo
+80. Aero Sotravia
+81. Aero Survey
+82. Aero Tanala
+83. Aero Trades (Western) Ltd.
+84. Aero Transporte S.A. (ATSA)
+85. Aero VIP
+86. Aero Vision
+87. Aero Vodochody
+88. Aero Zano
+89. Aeroalas Colombia
+90. Aerobusinessservice
+91. Aerocardal
+92. Aeroclub Flaps
+93. Aerocon
+94. Aerodespachos De El Salvador
+95. Aeroenlaces Nacionales
+96. Aerofan
+97. Aeroflot
+98. Aeroflot-Don
+99. Aeroflota Del Noroeste
+100. Aerogem Cargo
+101. Aeroingenieria
+102. Aeroitalia
+103. Aerojal
+104. Aerojet de Costa Rica
+105. Aerol
+106. Aerolineas Aereas Ejecutivas De Durango
+107. Aerolíneas Argentinas
+108. Aerolineas De El Salvador
+109. Aerolineas Del Sur
+110. Aerolineas Del Sureste
+111. Aerolineas Dominicanas
+112. Aerolineas Ejecutivas
+113. Aerolineas Ejecutivas Tarascas
+114. Aerolineas Mexicanas J S
+115. Aerolineas Pacifico Atlantico
+116. Aerolineas Regionales
+117. Aerolineas Sosa
+118. Aerolitoral
+119. AeroLogic
+120. Aeromar — ICAO: ROM
+121. Aeromar
+122. Aeromarket Express
+123. Aeromas
+124. Aeromax
+125. Aeromega
+126. Aeroméxico
+127. Aeromist-Kharkiv
+128. Aeronautica Militare
+129. Aeronautical Radio Inc
+130. Aeronaves Del Noroeste
+131. Aeronaves TSM
+132. Aeropac
+133. Aeropartner
+134. Aeropelican Air Services
+135. Aeroputul International Marculesti
+136. Aeroregional
+137. Aerosaab
+138. Aerosec
+139. Aeroservices Corporate
+140. Aeroservicios de la Costa
+141. Aeroservicios Ejecutivos Del Occidente
+142. Aeroservicios Ejecutivos Del Pacifico
+143. Aerosiyusa
+144. Aerosmith Aviation
+145. Aerostan
+146. Aerostar Airlines
+147. Aerosucre
+148. Aerosud Charter
+149. Aerosul Linhas Aereas
+150. Aerosun International
+151. Aerosuper
+152. Aerosur
+153. Aerosvit Airlines
+154. Aerotaxi
+155. Aerotaxis Dosmil
+156. Aerotec
+157. Aerotours
+158. Aerotrans Airlines
+159. Aerotranscargo
+160. Aerotransportes Internacionales De Torreon
+161. Aerotransportes Privados
+162. Aerotransportes Privados — ICAO: PVA
+163. Aerotransportes Rafilher
+164. Aerotrebol
+165. Aerotucan
+166. Aerotur-Air
+167. AeroUnion
+168. Aerovias Bueno
+169. Aerovias DAP
+170. Aerovis Airlines
+171. Aerovista Airlines
+172. Aerovista Gulf Express
+173. Aeroway
+174. Aeroynamics Malaga
+175. Aerro Direkt
+176. Aex Air
+177. Africa Airlines
+178. Africa Charter Airline
+179. Africa Freight Services
+180. Africa One
+181. Africa One — ICAO: CFR
+182. Africa West
+183. Africa World Airlines
+184. Afric'air Express
+185. African Express Airways
+186. African Medical and Research Foundation
+187. Afrijet
+188. Afrinat International Airlines
+189. Afriqiyah Airways
+190. Agroar - Trabalhos Aereos
+191. Aigle Azur
+192. Air 500
+193. Air Affaires Tchad
+194. Air Afrique Vacancies
+195. Air Albania
+196. Air Alfa
+197. Air Algérie
+198. Air Alize
+199. Air Alliance
+200. Air ALM
+201. Air Alpha Greenland
+202. Air Alps Aviation
+203. Air Alsie
+204. Air Ambar
+205. Air Anka
+206. Air Antilles
+207. Air Arabia
+208. Air Arabia Abu Dhabi
+209. Air Arabia Egypt
+210. Air Arabia Maroc
+211. Air Armenia
+212. Air Astra
+213. Air Atlanta Europe
+214. Air Atlanta Icelandic
+215. Air Atlantic Dominicana
+216. Air Atonabee
+217. Air Austral
+218. Air Bagan
+219. Air Bashkortostan
+220. Air Batumi
+221. Air Belgium
+222. Air Berlin
+223. Air Bohemia
+224. Air Borealis
+225. Air Botswana
+226. Air Brasd'or
+227. Air Brousse
+228. Air Bucharest
+229. Air Burkina
+230. Air Burundi
+231. Air Busan
+232. Air Caledonie
+233. Air Canada
+234. Air Canada Jazz
+235. Air Canada Rouge
+236. Air Caraibes
+237. Air Caraibes Atlantique
+238. Air Care Alliance
+239. Air Cargo Carriers
+240. Air Center Helicopters
+241. Air Central — ICAO: CRF
+242. Air Central
+243. Air Century
+244. Air Cess
+245. Air Changan
+246. Air Charity Network
+247. Air Charter Scotland
+248. Air Charter Service
+249. Air Charter Services
+250. Air Charters
+251. Air Charters Eelde
+252. Air Chathams
+253. Air China
+254. Air China Cargo
+255. Air China Inner Mongolia
+256. Air Choice One
+257. Air Class
+258. Air Connect
+259. Air Corporate
+260. Air Corridor
+261. Air Corsica
+262. Air Cote d'Ivoire
+263. Air Creebec
+264. Air Data
+265. Air Djibouti
+266. Air Do
+267. Air Dolomiti
+268. Air Europa
+269. Air Europe
+270. Air Express
+271. Air Falcon — ICAO: FLD
+272. Air Falcon
+273. Air Fiji
+274. Air Flamenco
+275. Air France
+276. Air Georgia
+277. Air Georgia — ICAO: GRG
+278. Air Ghana
+279. Air-Glaciers
+280. Air Greenland
+281. Air Guam
+282. Air Guilin
+283. Air Hamburg
+284. Air Hong Kong
+285. Air Horizont
+286. Air Iceland
+287. Air Incheon
+288. Air India
+289. Air India Express
+290. AIR INDOCHINE
+291. Air Inter Ivoire
+292. Air Intersalonika
+293. Air Inuit
+294. Air-Invest
+295. Air Italy
+296. Air ITM
+297. Air Ivoire
+298. Air Jamaica
+299. Air Japan
+300. Air Jetsul
+301. Air KBZ
+302. Air Key West
+303. Air Kiribati
+304. Air Koryo
+305. Air Kufra
+306. Air Lazur
+307. Air Liaison
+308. Air Libya
+309. Air Lift
+310. Air-Lift Associates
+311. Air Lituanica
+312. Air Loyaute
+313. Air Luxor
+314. Air Macau
+315. Air Mach
+316. Air Madagascar — ICAO: MDG
+317. Air Madagascar
+318. Air Malawi
+319. Air Maldives
+320. Air Mali
+321. Air Malta
+322. Air Manas
+323. Air Mauritius
+324. Air Max
+325. Air Medical
+326. Air Mediterranean
+327. Air Mediterranee
+328. Air Memphis
+329. Air Moana
+330. Air Moldova
+331. Air Montenegro
+332. Air Mountain
+333. Air Mozambique
+334. Air Muskoka
+335. Air Namibia
+336. Air Napier
+337. Air Navigation And Trading Co. Ltd.
+338. Air Nelson
+339. Air Net Private Charter
+340. Air Nevada
+341. Air New Zealand
+342. Air Next
+343. Air Niamey
+344. Air Nippon Network Co. Ltd.
+345. Air Niugini
+346. Air North
+347. Air Nostrum
+348. Air Nunavut
+349. Air One
+350. Air One Cityliner
+351. Air One Executive
+352. Air Ontario
+353. Air Panama
+354. Air Partner
+355. Air Peace
+356. Air Pegasus
+357. Air Philippines
+358. Air Plan International
+359. Air Premia
+360. Air Rarotonga
+361. Air Resorts
+362. Air Routing International Corp.
+363. Air Safaris and Services
+364. Air Saigon
+365. Air Saint-Pierre
+366. Air Samarkand — ICAO: SND
+367. Air San Juan
+368. Air Schefferville
+369. Air Senegal
+370. Air Seoul
+371. Air Serbia
+372. Air Service Center
+373. Air Seychelles
+374. Air Sinai
+375. Air Slovakia
+376. Air Solutions
+377. Air Somalia
+378. Air Southwest
+379. Air Sport
+380. Air Spray
+381. Air Srpska
+382. Air Sunshine
+383. Air Tahiti
+384. Air Tahiti Nui
+385. Air Tahoma
+386. Air Tanzania
+387. Air Taxi & Charter International
+388. Air-Taxi Europe
+389. Air Tchad
+390. Air Tenglong
+391. Air Thanlwin
+392. Air Tindi
+393. Air Today
+394. Air Tractor
+395. Air Traffic GmbH
+396. Air Transat
+397. Air Transport Association
+398. Air Transport Europe
+399. Air Transport International
+400. Air Travel
+401. Air Tungaru
+402. Air Turks and Caicos
+403. Air Ukraine
+404. Air Umbria
+405. Air Urga
+406. Air Vanuatu
+407. Air Vardar
+408. Air VIA
+409. Air Volta
+410. Air Walser
+411. Air Wisconsin
+412. Air X Charter
+413. Air Zermatt AG
+414. Air Zimbabwe
+415. AirACT
+416. AirAsia
+417. AirAsia Cambodia
+418. AirAsia Japan
+419. AirAsia X
+420. airBaltic
+421. AirBlue
+422. AirBridgeCargo Airlines
+423. Airbus
+424. Airbus France
+425. Airbus Transport International
+426. Aircalin
+427. Aircompany Armenia
+428. Aircompany Chaika
+429. Aircompany Grodno
+430. Aircraft Management Group
+431. Aircruising Australia
+432. Airest
+433. Airest — ICAO: AIT
+434. AirExplore
+435. Airfast Indonesia
+436. Airfix Aviation
+437. AirGO Private Airline
+438. Airhub Airlines
+439. Airjet Exploracao Aerea De Carga
+440. Airkenya Express
+441. Airlec Air Espace
+442. Airlift
+443. Airlinair
+444. Airline Alania
+445. Airline Skol
+446. Airlines Of Tasmania
+447. Airlink — ICAO: JAR
+448. Airlink
+449. Airlink Airways
+450. Airmark Aviation
+451. Airmax
+452. AirNet
+453. Airnorth
+454. Airpac Airlines
+455. AirPink
+456. Airport Bratsk
+457. Airport Helicopter Basel
+458. Airquarius Air Charter
+459. Airservices Australia
+460. AirSF Flight Services
+461. AirShare
+462. AirSial
+463. AirSmart
+464. AirSprint
+465. Airstars
+466. Airstream
+467. AirSWIFT
+468. AirTanker
+469. Airtask
+470. AirTraffic
+471. AirTran Airways
+472. Airvallee
+473. Airvantage Incorporated
+474. Airventure
+475. Airways Corporation of New Zealand
+476. Airways Flight Training
+477. Airways International
+478. Airwing
+479. AIS Airlines
+480. Ajet — ICAO: AJY
+481. AJet
+482. Akasa Air
+483. Al Rais Cargo
+484. Alajnihah for Air Transport
+485. Alamo Aviacion
+486. Alante Air Charter
+487. Alas de Venezuela
+488. Alaska Airlines
+489. Alaska Central Express
+490. Alba Servizi Aerotrasporti
+491. Albanian Airlines
+492. AlbaStar
+493. Albatros Airlines
+494. Albawings
+495. Alberni Airways
+496. Alberta Citylink
+497. Alberta Government
+498. Albinati Aeronautics
+499. Albion Aviation
+500. Alcon Servicios Aereos
+501. Aleem
+502. Alexandria Airlines
+503. Alfa Air
+504. Alfa Airlines
+505. Algoma Airways
+506. Alidaunia
+507. Aliparma
+508. AlisCargo Airlines
+509. Aliserio
+510. Alitalia
+511. Alitalia Express
+512. Aliven
+513. ALK Airlines
+514. Alkan Air
+515. Alkan Air — ICAO: ALN
+516. All Nippon Airways
+517. Allegiant Air
+518. Allegro
+519. Alliance Air
+520. Alliance Airlines
+521. Alliance Avia
+522. Allied Air
+523. Allied Command Europe (Mobile Force)
+524. AlMasria Universal Airlines
+525. Aloha Air Cargo
+526. Alphaland Aviation
+527. Alpi Eagles
+528. Alpine Air Express
+529. Alpine Flightservice
+530. Alrosa
+531. Alta Flights (Charters) Ltd.
+532. Altus Airlines
+533. Alyeska Air Service
+534. Amadeus Global Travel Distribution
+535. Amakusa Airlines
+536. Amapola Flyg
+537. Amas
+538. AMC Airlines
+539. AMC Aviation
+540. Amelia
+541. Ameravia
+542. Amerer Air
+543. America West Airlines
+544. American Air Charter
+545. American Airlines
+546. American Eagle Airlines
+547. American Falcon
+548. American Jet International
+549. Ameriflight
+550. Amerijet International
+551. Ameristar
+552. Amira Air
+553. Amsterdam Airlines
+554. ANA & JP Express
+555. Anap Jets
+556. Anda Air
+557. Anderson Air
+558. Andes Lineas Aereas
+559. Angara Airlines
+560. Angel Airlines
+561. Anglo Cargo
+562. Anguilla Air Services
+563. Angus Aviation
+564. Animawings
+565. Ansett Australia
+566. Antinea Airlines
+567. Antonov Airlines
+568. Antrak Air
+569. AOM French Airlines
+570. APG Airlines
+571. Appalachian Flying Service
+572. Arab Wings
+573. Arajet
+574. Aravco Ltd.
+575. Arc en Ciel
+576. Arca Aerovias Colombianas Ltda.
+577. Arcus Air
+578. Argentine Air Force
+579. Ariana Afghan Airlines
+580. Arik Air
+581. Arizona Express Airlines
+582. Arkhangelsk Airlines
+583. Arkia Israeli Airlines
+584. Armavia
+585. Armenia Airways
+586. Armenian Airlines
+587. Armenian Airlines — ICAO: RME
+588. Armstrong Air
+589. Army Air Corps
+590. Aroostook Aviation
+591. Arrow Air
+592. Arrowhead Airways
+593. Aruba Airlines
+594. As — ICAO: AOO
+595. Aserca Airlines
+596. ASG Business Aviation
+597. Asia Aero Survey and Consulting Engineers
+598. Asia Cargo Airlines
+599. Asia Pacific Airlines
+600. Asian Express General Aviation Wuxi
+601. Asian Spirit
+602. Asian Wings Airways
+603. Asiana Airlines
+604. Askari Aviation
+605. Asky Airlines
+606. ASL Airlines
+607. Aspen Aviation
+608. Aspen Helicopters
+609. Astar Air Cargo
+610. Astonjet
+611. Astraeus
+612. Astral Aviation
+613. Astro Air International
+614. ATA Airlines
+615. ATA Brasil
+616. ATI Jet
+617. Atlantair Ltd.
+618. Atlantic Aero and Mid-Atlantic Freight
+619. Atlantic Air Lift
+620. Atlantic Airlines
+621. Atlantic Airways
+622. Atlantic Coast Airlines
+623. Atlantic Coast Jet
+624. Atlantic Helicopters
+625. Atlantic Island Airways
+626. Atlantic Richfield Company
+627. Atlantic Southeast Airlines
+628. Atlantic Southeast Airlines — ICAO: CAA
+629. Atlantique Air Assistance
+630. Atlantis Airlines (USA)
+631. Atlantis European Airways
+632. Atlantis Transportation Services
+633. Atlas Air
+634. Atlas Air Service
+635. Atlas Airlines
+636. Atlas Helicopters
+637. AtlasGlobal Ukraine
+638. Atlasjet
+639. ATMA
+640. ATR — ICAO: EVX
+641. Atran
+642. Auckland Rescue Helicopter
+643. Audi Air
+644. Augsburg Airways
+645. Augusta Air Luftfahrtunternehmen
+646. Aurela
+647. Auric Air
+648. Aurigny Air Services
+649. Aurora
+650. Aurora Airlines
+651. Aurora Aviation
+652. Austral Lineas Aereas
+653. Australia Asia Airlines
+654. Australian air Express
+655. Australian Maritime Safety Authority
+656. Austrian Airlines
+657. AV8 Helicopters
+658. Av8Jet
+659. Avag Air
+660. Avanti Air
+661. Avcard Services
+662. AVCOM
+663. Avcon Jet
+664. Avcon Jet Malta
+665. Avcon Jet San Marino
+666. Avcorp Registrations
+667. Avelo Airlines
+668. Avfinity
+669. Avia Air N.V.
+670. Avia Business Group
+671. Avia Consult Flugbetriebs
+672. Avia Traffic
+673. Aviacion Comercial de America
+674. Aviacon Zitotrans
+675. Aviaexpress
+676. Avialeasing Aviation Company
+677. Avialesookhrana
+678. Avianca
+679. Avianca Cargo
+680. Avianca Costa Rica
+681. Avianca Ecuador
+682. Avianca El Salvador
+683. Avianergo
+684. Aviapaslauga
+685. Aviast Air
+686. Aviastar
+687. Aviastar-TU
+688. Aviateca
+689. Aviation Advisor
+690. Aviation Amos
+691. Aviation Charter Services
+692. Aviation Horizons
+693. Aviation Legere De L'Armee De Terre
+694. Aviation Management Corporation
+695. Aviation Services
+696. Aviator Airways
+697. Aviavilsa
+698. Aviaxess
+699. Avient Aviation
+700. Avinor
+701. Avio Nord
+702. Aviogenex
+703. Avion Express
+704. Aviones Para Servirle
+705. Aviones Unidos
+706. Avionord
+707. Avior Airlines
+708. Aviostart
+709. Avolar Aerolineas
+710. Awesome Flight Services (PTY) Ltd.
+711. Awsaj Aviation Services
+712. Axel Rent
+713. Ayeet Aviation & Tourism
+714. Aykavia Aircompany
+715. Azal Avia Cargo
+716. Azerbaijan Airlines
+717. Azimuth
+718. Azman Air
+719. Azores Airlines
+720. Aztec Airways
+721. Azul Brazilian Airlines
+722. Azur Air
+723. Azur Air Ukraine
+724. Azzurra Air
+725. B&H Airlines
+726. BA CityFlyer
+727. Babcock MCS Espana
+728. Babcock MCS Italia
+729. Babcock MCS Onshore
+730. Babcock MCS Portugal
+731. Babcock Scandinavian AirAmbulance — ICAO: BNO
+732. Babcock Scandinavian AirAmbulance
+733. BAC Express Airlines
+734. BACH Flugbetriebsges
+735. Badr Airlines
+736. BAe Systems
+737. BAE Systems — ICAO: WTN
+738. BAe Systems Marine
+739. Bahamasair
+740. Bahrain Air BSC (Closed)
+741. Bahrain Defence Force
+742. Bahrain Executive Air Services
+743. Bairline
+744. Baker Aviation — ICAO: BAJ
+745. Baker Aviation
+746. BAL Bashkirian Airlines
+747. Balmoral Central Contracts
+748. Baltia Air Lines
+749. Baltic Airlines
+750. Baltic Aviation
+751. Baltic Jet Aircompany
+752. Baltijas Helicopters
+753. Baltimore Air Transport
+754. Bamboo Airways
+755. Bangkok Airways
+756. Bangkok Aviation Center
+757. BankAir
+758. Bar XH Air
+759. Barnes Olsen Aeroleasing
+760. Baron Aviation Services
+761. Baseops International
+762. Basler Flight Service
+763. Bassaka Air
+764. Batik Air
+765. BCT Aviation
+766. Bear Flight
+767. Bearskin Lake Air Service
+768. Beijing Airlines
+769. Bel Air Aviation
+770. Bel Air Helicopters
+771. Belair Airlines
+772. Belavia
+773. Belgavia
+774. Belgian Air Force
+775. Belgian Army
+776. Belgian Navy
+777. Bell Helicopter Textron
+778. Belle Air
+779. Bellesavia
+780. Bellview Airlines
+781. Bemidji Airlines
+782. Benair
+783. Benders Air
+784. Benin Golf Air
+785. Benina Air
+786. Bergen Air Transport
+787. Bering Air
+788. Berjaya Air
+789. Berkut Air
+790. BermudAir
+791. Berniq Airways
+792. Berry Aviation
+793. Berytos Airlines
+794. Best Air
+795. Best Aviation Ltd
+796. Bestfly Aruba
+797. Bestfly Cabo Verde
+798. BF-Lento OY
+799. BH Air
+800. Bhutan Airlines
+801. Big Island Air
+802. Big Sky Airlines
+803. Bighorn Airways
+804. Billund Air Center
+805. Biman Bangladesh Airlines
+806. BinAir
+807. Bingo Airways
+808. Binter Canarias
+809. Bioflight
+810. Bismillah Airlines
+811. Bissau Discovery Flying Club
+812. Blom Geomatics
+813. Blue Air
+814. Blue Airways
+815. Blue Bird Aviation
+816. Blue Chip Jet
+817. Blue Dart Aviation
+818. Blue Islands
+819. Blue Jet
+820. Blue Line
+821. Blue Panorama Airlines
+822. Blue Sky America
+823. Blue Sky Aviation
+824. Blue Square Aviation
+825. Blue Swann Aviation
+826. Blue Wing Airlines
+827. Blue1
+828. Bluebird Airways
+829. Bluebird Aviation
+830. Bluebird Nordic
+831. bmibaby
+832. BMW
+833. BN Group Limited
+834. Boeing
+835. Boliviana de Aviación
+836. Bombardier
+837. Bombardier — ICAO: BFO
+838. Boniair
+839. Bonza
+840. Bookajet
+841. Bordaire
+842. Boutique Air
+843. Boutique Aviation
+844. BRA — ICAO: BRX
+845. Braathens
+846. Braniff International Airways
+847. Branson Airlines
+848. Bravo Airways
+849. Brazilian Air Force
+850. Breeze Airways
+851. Breeze Ltd
+852. Briansk State Air Enterprise
+853. Briggs Marine Environmental Services
+854. Bright Aviation Services
+855. Bristow Helicopters
+856. Brit Air
+857. British Airways
+858. British Airways Shuttle
+859. British Antarctic Survey
+860. British International Helicopters
+861. British Mediterranean Airways
+862. British Midland Regional
+863. British Petroleum Exploration
+864. British Sky Broadcasting
+865. Brock Air Services
+866. Bromma Air Maintenance
+867. Brussels Airlines
+868. Budapest Aircraft Service
+869. Buddha Air
+870. Budget Air Bangladesh
+871. Buffalo Airways
+872. Bugulma Air Enterprise
+873. Bukovyna
+874. Bul Air
+875. Bulgaria Air
+876. Bundepolizei-Fliegertruppe
+877. Buquebus Líneas Aéreas
+878. Buraq Air
+879. Business Aviation Asia
+880. Business Express
+881. Business Express Delivery
+882. Business Flight Sweden
+883. Business Jet Sweden
+884. Business Wings
+885. Butte Aviation
+886. Buzz
+887. Buzzaway Limited
+888. BWA (2002) Ltd
+889. BySky
+890. CABI
+891. Cabo Verde Airlines
+892. Cabo Verde Express
+893. Caicos Express Airways
+894. Cairo Air Transport Company
+895. CAL Cargo Air Lines
+896. Calafia Airlines
+897. California Western
+898. Calm Air
+899. Calstar
+900. Camai Air
+901. Camair-Co
+902. Cambodia Airways
+903. Cambodia Angkor Air
+904. Camex Airlines
+905. Canadian Airways Congo
+906. Canadian Coast Guard
+907. Canadian Eagle Aviation
+908. Canadian Helicopters
+909. Canadian North
+910. Canadian North — ICAO: MPE
+911. Canadian Regional Airlines
+912. CanaryFly
+913. Canavia
+914. CanJet
+915. Canlink Aviation
+916. CanWest Air
+917. Cape Air
+918. Capital Air Ambulance
+919. Capital Airlines
+920. Capital Airlines — ICAO: CPD
+921. Cardiff Wales Flying Club
+922. Cardig Air
+923. Cardolaar
+924. CareFlight
+925. Cargo Air
+926. Cargo Three
+927. Cargoitalia
+928. Cargojet Airways
+929. CargoLogicAir
+930. Cargolux
+931. Cargolux Italia
+932. Caribair
+933. Caribbean Airlines
+934. CARICOM AIRWAYS (BARBADOS) INC.
+935. Carpatair
+936. Carpatair Flight Training
+937. Carranza
+938. Carson Air
+939. Caspian Airlines
+940. Castle Aviation
+941. Cat Aviation
+942. Catex
+943. Cathay Pacific
+944. Catreus
+945. Caverton Helicopters
+946. Cavok Air
+947. Cayman Airways
+948. CCML Airlines
+949. Cebu Pacific
+950. Cecil Aviation
+951. Cega Aviation
+952. CEIBA Intercontinental
+953. Cello Aviation
+954. Celtic Airways
+955. Celtic West
+956. CemAir
+957. Central Air Southwest
+958. Central Airlines
+959. Central American Airlines
+960. Central Mountain Air
+961. Centralwings
+962. Centre of Applied Geodynamica
+963. Centreline
+964. Centurion Air Cargo
+965. Chabahar Airlines
+966. Chair Airlines
+967. Chalair Aviation
+968. Challenge Air Cargo
+969. Challenge Air Transport
+970. Challenge Airlines
+971. Challenge Aviation
+972. Cham Wings Airlines
+973. Charter Jets
+974. Chartright Air
+975. Chautauqua Airlines
+976. CHC Denmark
+977. CHC Helicopter
+978. CHC Helicopters
+979. CHC Helikopter Service
+980. Chengdu Airlines
+981. Chicago Air
+982. Chief Rat Flight Services
+983. China Airlines
+984. China Cargo Airlines
+985. China Eastern Airlines
+986. China Express Airlines
+987. China Northern Airlines
+988. China Postal Airlines
+989. China Southern Airlines
+990. China Southern Cargo
+991. China United Airlines
+992. Chongqing Airlines
+993. Chrono Aviation
+994. Chrono Jet
+995. Cielos Airlines
+996. Cimber Air
+997. Cirrus Airlines
+998. CITIC Offshore Helicopter
+999. Citilink
+1000. City Airways
+1001. Cityjet
+1002. Cityline Hungary
+1003. Civair Airways
+1004. Civil Air Patrol
+1005. Civil Aviation Authority
+1006. Civil Aviation Inspectorate of the Czech Republic
+1007. Claessens International Limited
+1008. Clay Lacy Aviation
+1009. Clipper Jet
+1010. Clowes Estates Limited
+1011. CMA CGM AirCargo
+1012. CNET
+1013. Coast Air
+1014. Coastal Aviation
+1015. COBALT
+1016. Cobham Flight Inspection
+1017. Colorful GuiZhou Airlines
+1018. Columbia Airlines
+1019. Columbia Helicopters
+1020. Comair
+1021. Comair — ICAO: COM
+1022. Comfort Express Virtual Charters
+1023. Comfort Express Virtual Charters Albany
+1024. Comlux Aruba
+1025. Comlux Aviation
+1026. Commandement Du Transport Aerien Militaire Francais
+1027. Commodore Aviation
+1028. CommutAir
+1029. Compagnia Aeronautica Italiana
+1030. Compagnia Generale Ripreseaeree
+1031. Compagnie Aerienne du Mali
+1032. Compania Aerea de Valencia
+1033. Compania Helicopteros Del Sureste
+1034. Compass Airlines
+1035. Compass Cargo Airlines
+1036. Compass International Airways
+1037. Conair
+1038. Condor
+1039. Condor — ICAO: CIB
+1040. Congo Air
+1041. Congo Airways
+1042. Conifair Aviation
+1043. Connect Airlines
+1044. Conquest Air
+1045. Consorcio Aviaxsa
+1046. Consorcio Helitec
+1047. Constanta Airline
+1048. Continental Airlines
+1049. Continental Micronesia
+1050. Contour Aviation
+1051. Conviasa
+1052. Cooper Aerial Surveys
+1053. Copa Airlines
+1054. Copenhagen Airtaxi
+1055. Copterline
+1056. Corendon Airlines
+1057. Corporate Air — ICAO: CPR
+1058. Corporate Air — ICAO: CPT
+1059. Corporate Air
+1060. Corporate Airlink
+1061. Corsair
+1062. Cottesmore Flying Training Unit
+1063. Cougar Helicopters
+1064. Coulson Aviation
+1065. Coulson Flying Service
+1066. Country Connection Airlines
+1067. Cowi
+1068. Coyne Aviation
+1069. Cree Airways
+1070. Crest Aviation
+1071. Cristalux
+1072. Croatia Airlines
+1073. Croatian Air Force
+1074. Cronos Airlines
+1075. Crystal Shamrock
+1076. CSA Air
+1077. CSI Aviation
+1078. Cubana de Aviación
+1079. Cygnus Air
+1080. Cyprair Tours
+1081. Cyprus Airways
+1082. Czech Air Force
+1083. Czech Airlines
+1084. Daallo Airlines
+1085. Dahla Airlines
+1086. Daimler-Chrysler
+1087. Daka
+1088. Dalian Airlines
+1089. Dan Air
+1090. Dana Air
+1091. Dancopter
+1092. Danish Air Force
+1093. Danish Army
+1094. Danish Navy
+1095. Danu Oro Transportas
+1096. DAP Helicopteros
+1097. Darwin Airline
+1098. Dash Air Charter
+1099. Dasnair
+1100. Dassault Aviation
+1101. Dassault Falcon Service
+1102. DAT — ICAO: DTR
+1103. dba
+1104. DC Aviation
+1105. De Havilland
+1106. DEA Aviation
+1107. Deccan Aviation
+1108. Deer Jet
+1109. Deer Jet Beijing
+1110. Delta Aerotaxi
+1111. Delta Air Elite
+1112. Delta Air Lines
+1113. Delta Express International
+1114. Delta Private Jets
+1115. Denim Air
+1116. Departmento De Agricultura De La Generalitat De Cataluna
+1117. Desert Jet
+1118. DETA Air
+1119. Deutsches Zentrum fur Luft-und Raumfahrt EV
+1120. Dexter Air Taxi
+1121. DFS UK Limited
+1122. DHL — ICAO: DHK
+1123. DHL Aero Expreso
+1124. DHL Aviation
+1125. DHL de Guatemala
+1126. DHL International
+1127. Di Air
+1128. Diamond Sky
+1129. Dinar
+1130. Discover Air
+1131. Divi Divi Air
+1132. DLR
+1133. Dniproavia
+1134. DonbassAero
+1135. Donghai Airlines
+1136. Dornier Aviation Nigeria Aiep
+1137. Dos Mundos
+1138. Dragonair
+1139. DragonFly Executive
+1140. Dreamline Aviation
+1141. DRF Luftrettung
+1142. Druk Air
+1143. Dubai Air Wing
+1144. Ducair
+1145. Dunyaya Bakis Hava Tasimaciligi
+1146. Duo Airways
+1147. Dynamic Air
+1148. Dynamic Airways
+1149. E-Aviation
+1150. E-Cargo Airlines
+1151. E+S Air
+1152. EAA Escola De Aviacao Aerocondor
+1153. Eagle Air Iceland
+1154. Eagle Aviation
+1155. Eagle Creek Aviation
+1156. Eagle Jet Charter
+1157. Eagles Airlines
+1158. East Asia Airlines
+1159. East Horizon
+1160. East Midlands Helicopters
+1161. East-West Airlines
+1162. Eastar Jet
+1163. Eastern Air Executive
+1164. Eastern Airlines
+1165. Eastern Airways
+1166. Eastern Atlantic Virtual Airlines
+1167. Eastern Australia Airlines
+1168. Eastern Sky Jets
+1169. Eastok Avia
+1170. Eastwind Airlines
+1171. Easy Charter
+1172. EasyFly
+1173. easyJet
+1174. EATIS
+1175. Eclair Aviation
+1176. Eclipse Aviation
+1177. EcoJet
+1178. Edelweiss Air
+1179. EGT Jet
+1180. EgyptAir
+1181. EgyptAir Cargo
+1182. Ei Air Exports
+1183. EJM Europe
+1184. El Al
+1185. El Sol De America
+1186. Eldinder Aviation
+1187. Electra Airways
+1188. Elicar
+1189. Elieuro
+1190. Elifriulia
+1191. Elilombarda
+1192. Elimediterranea
+1193. Elitaliana
+1194. Elitavia Malta
+1195. Elite Air
+1196. Elite Airways
+1197. Elitellina
+1198. Elliott Aviation
+1199. Embraer
+1200. Emerald Airways
+1201. Emetebe
+1202. Emirates
+1203. Emirates Flight Training Academy
+1204. Emperor Aviation
+1205. Empire Airlines
+1206. Empire Aviation
+1207. Empresa Aero-Servicios Parrague
+1208. Empresa de Aviacion Aerogaviota
+1209. Empressa Brasileira de Infra-Estrutura Aeroportuaria-Infraero
+1210. Empyreal Jet
+1211. ENAC Ecole Aviation Civile
+1212. Enerjet
+1213. Enter Air
+1214. Enterprise World Airways
+1215. Envoy Air
+1216. Eos Airlines
+1217. Epsilon Aviation
+1218. Equaflight Service
+1219. Equair
+1220. Era Helicopters
+1221. Eram Air
+1222. Eritrean Airlines
+1223. Espace Aviation Services
+1224. Esso Resources Canada
+1225. Estafeta
+1226. Estelar
+1227. Estonian Air
+1228. Estrellas Del Aire
+1229. ETF Airways
+1230. Ethiopian Airlines
+1231. Etihad Airways
+1232. Euro-Asia Air
+1233. Euro Link
+1234. Euroair
+1235. EuroAtlantic Airways
+1236. Eurocontrol
+1237. Eurocopter
+1238. Eurocopter Deutschland
+1239. EuroJet Aviation
+1240. Eurojet Limited
+1241. Eurolot
+1242. Europe Airpost
+1243. European Air Charter
+1244. European Air Transport
+1245. European Cargo
+1246. European Coastal Airlines
+1247. European Executive
+1248. European Executive Express
+1249. European Flight Academy
+1250. European Flight Service
+1251. European Flyers
+1252. Eurowings
+1253. Eurowings Discover
+1254. EVA Air
+1255. Evergreen International Airlines
+1256. Everts Air Alaska
+1257. Ewa Air
+1258. Excellent Air
+1259. Execair Aviation
+1260. Execuflight
+1261. Execujet Charter
+1262. Execujet Middle East
+1263. Execujet Scandinavia
+1264. Executive Airlines
+1265. Executive Airlink
+1266. Executive Aviation Services
+1267. Executive Jet Charter
+1268. Executive Jet Management
+1269. Executive Turbine Aviation
+1270. Express Air
+1271. Express Air Cargo
+1272. Express Air Charter
+1273. ExpressJet Airlines
+1274. Exxaero
+1275. Exxavia Limited
+1276. EZ Air
+1277. Eznis Airways
+1278. FAI rent-a-jet
+1279. Fair Aviation
+1280. Fairoaks Flight Centre
+1281. Fairways Corporation
+1282. Falcon Air Express
+1283. Falcon Aviation Services
+1284. Far Eastern Air Transport
+1285. Farnair Hungary
+1286. Farnair Netherlands
+1287. Farnair Switzerland
+1288. Faroejet
+1289. Fast Air
+1290. Fastjet
+1291. Federal Air
+1292. Federal Aviation Administration
+1293. FedEx
+1294. Felix Airways
+1295. Feniks Airline
+1296. Fenix Air Charter
+1297. Feuerwehr-Flugdienst Niedersachsen
+1298. Fiji Airways
+1299. Finistair
+1300. Finnair
+1301. FinnHEMS
+1302. Finnish Air Force
+1303. Firefly
+1304. First Air
+1305. First Flying
+1306. First Sabre
+1307. Fischer Air Polska
+1308. FitsAir
+1309. Flair Airlines
+1310. Flamingo Air-Line
+1311. Flash Airlines
+1312. Fleet Air International
+1313. Flexflight
+1314. Flexjet
+1315. Flexjet Europe
+1316. Flexjet Operations Malta
+1317. Flight Alaska
+1318. Flight Calibration Services — ICAO: FCK
+1319. Flight Calibration Services
+1320. Flight Dispatch Services
+1321. Flight options
+1322. Flight Safety Limited
+1323. Flight Trac
+1324. Flight Training Europe
+1325. FlightExec
+1326. Flightline
+1327. Flightlink
+1328. Flightpath Charter Airways
+1329. Flightworks
+1330. Florida Air Cargo
+1331. Florida West International Airways
+1332. FLowair Aviation
+1333. Fltplan
+1334. Flugschule Basel
+1335. Flugschule Eichenberger
+1336. Flugwerkzeuge Aviation Software
+1337. Fly 7
+1338. Fly Across
+1339. Fly Africa Zimbabwe
+1340. Fly AllWays
+1341. Fly Angola
+1342. Fly Baghdad
+1343. Fly-Coop Air Service
+1344. Fly Europa Limited
+1345. Fly Excellent
+1346. Fly Gangwon
+1347. Fly Jamaica Airways
+1348. Fly Jinnah
+1349. Fly Jordan
+1350. Fly Oya
+1351. Fly Pro
+1352. Fly SAX
+1353. Fly Sky Airlines — ICAO: FSQ
+1354. Fly Sky Airlines
+1355. Fly Tyrol
+1356. Fly Wex
+1357. Fly2Sky
+1358. Fly540
+1359. Flyadeal
+1360. FlyArna
+1361. FlyArystan
+1362. Flybe
+1363. Flybe Finland Oy
+1364. FlyBig
+1365. Flybondi
+1366. Flycolumbia
+1367. Flycom
+1368. flydubai
+1369. FlyEgypt
+1370. flyExclusive
+1371. Flygprestanda
+1372. FlyGTA Airlines
+1373. Flyguppdraget Backamo
+1374. Flying Dolphin Airlines
+1375. Flying Service
+1376. FLYJET
+1377. FlyLal
+1378. FlyLAL Charters
+1379. FlyMe
+1380. FlyMontserrat
+1381. flynas
+1382. FlyOne
+1383. FlyPelican
+1384. FlySafair
+1385. FMG Verkehrsfliegerschule Flughafen Paderborn-Lippstadt
+1386. Fokker
+1387. Fonnafly
+1388. Force Aerienne Francaise
+1389. Ford Motor Company
+1390. Formula One Management
+1391. Fort Aero
+1392. Fortunair Canada
+1393. Foster Yeoman
+1394. Four Star Aviation / Four Star Cargo
+1395. FOX Linhas Aereas
+1396. Foxair
+1397. FR Aviation
+1398. France Marine Nationale
+1399. Fred. Olsen
+1400. Freebird Airlines
+1401. Freedom Air
+1402. Freedom Airline Express
+1403. Freedom Airlines
+1404. Freight Runners Express
+1405. French Bee
+1406. Frontier Airlines
+1407. Frontier Commuter
+1408. Frontier Flying Service
+1409. Frontier Guard
+1410. FSH Luftfahrtunternehmen
+1411. Fuji Dream Airlines
+1412. Fumigacion Aerea Andaluza
+1413. Fun Flying Thai Air Service
+1414. Fuzhou Airlines
+1415. G5 Executive
+1416. GainJet
+1417. Galistair Infinite Aviation
+1418. Gama Aviation
+1419. Gandalf Airlines
+1420. Garuda Indonesia
+1421. Gazpromavia
+1422. GB Airlink
+1423. GCS Air Service
+1424. GECAS
+1425. Gendall Air
+1426. Gendarmerie Belge
+1427. General Atomic AeroTech Systems
+1428. General Aviation
+1429. General Aviation Flying Services
+1430. Genex
+1431. Genghis Khan Airlines
+1432. Geo Sky Airline
+1433. Georgian Airlines
+1434. Georgian Airways
+1435. German Air Force
+1436. German Air Force - FLB
+1437. German Airways
+1438. German Army
+1439. German Navy
+1440. German Sky Airlines
+1441. Germania
+1442. Germanwings
+1443. Gesellschaft Fur Flugzieldarstellung
+1444. Gestair
+1445. Gestair Aviation Malta
+1446. GetJet Airlines
+1447. Ghadames Air Transport — ICAO: GHT
+1448. Ghadames Air Transport
+1449. Global Air Charter
+1450. Global Air Charters
+1451. Global Air Transport
+1452. Global Airways
+1453. Global Aviation
+1454. Global Jet Austria
+1455. Global Jet Luxembourg
+1456. Global Supply Systems
+1457. Global X
+1458. Globe Jet
+1459. GlobeAir
+1460. Globus
+1461. Go First
+1462. Go2Sky
+1463. Gofir
+1464. GoJet Airlines
+1465. Gol Linhas Aéreas
+1466. GoldAir
+1467. Goldeck Flug
+1468. Golden Air
+1469. Golden Eagle Air Services (FAA)
+1470. Golden Myanmar Airlines
+1471. Gomel Airlines
+1472. GP Aviation
+1473. Grafair
+1474. Granada Aviacion
+1475. Grand Canyon Airlines
+1476. Grand China Air
+1477. Grand Cru Airlines
+1478. Grant Aviation
+1479. Great American Airways
+1480. Great Lakes Airlines
+1481. Great Plains Airlines
+1482. Great Wall Airlines
+1483. Greater Bay Airlines
+1484. Greek Navy
+1485. Green Africa Airways
+1486. Greenfly
+1487. Greybird Aviation
+1488. Griffin Aviation
+1489. Grossmann Jet Service
+1490. Grup Air-Med
+1491. Grupo TACA
+1492. GTA Air
+1493. Guard Systems
+1494. Guinea Ecuatorial Airlines
+1495. Gulf Air
+1496. Gulf Air Bahrain
+1497. Gulf & Caribbean Cargo / Contract Air Cargo
+1498. Gulf Wings
+1499. Gulfstream Aerospace
+1500. Gulfstream International Airlines
+1501. GullivAir
+1502. Gum Air
+1503. Guna Airlines
+1504. Gwyn Aviation
+1505. GX Airlines
+1506. Hageland Aviation Services
+1507. Hahn Air
+1508. Hai Au Aviation
+1509. Hainan Airlines
+1510. Hala Air
+1511. Hamburg Airways
+1512. Hamlin Jet
+1513. Hangar 8
+1514. Hangard Aviation
+1515. Hankook Airline
+1516. Hans Airways
+1517. Hansung Airlines
+1518. Harmony Jets
+1519. Haverfordwest Air Charter Services
+1520. Hawaiian Airlines
+1521. Hawk Air
+1522. HC Airlines
+1523. Hebei Airlines
+1524. Hebradran Air Services
+1525. Helenia Helicopter Service
+1526. Heli Air Monaco
+1527. Heli Air Services
+1528. Heli Ambulance Team
+1529. Heli Bernina
+1530. Heli France
+1531. Heli Holland
+1532. Heli Hungary
+1533. Heli-Link
+1534. Heli Securite
+1535. Heli Service International
+1536. Héli-Union
+1537. Heliaviation Limited
+1538. Helibravo Aviacao
+1539. Helicap
+1540. Helicentre Coventry
+1541. Helicol
+1542. Helijet International
+1543. Helipistas
+1544. Heliportugal
+1545. Helistar — ICAO: HSR
+1546. Helistar
+1547. Heliswiss
+1548. Helitrans
+1549. Helitrans — ICAO: HTA
+1550. Helitt Líneas Aéreas
+1551. HELITY Copter Airlines
+1552. Heliworks
+1553. Hellenic Air Force
+1554. Hellenic Airways
+1555. Hellenic Imperial Airways
+1556. Hello
+1557. Hello Jets
+1558. Helog
+1559. Helvetic Airways
+1560. Hera Flight
+1561. Hermes Airlines
+1562. Heron Aviation
+1563. Heston Airlines
+1564. Hewa Bora Airways
+1565. Hi Air
+1566. Hi Fly
+1567. Hi-Jet Helicopter Services
+1568. Hibernian Airlines
+1569. Himalaya Airlines
+1570. Hinterland Aviation
+1571. HiSky
+1572. HK Express
+1573. Hogan Air
+1574. Hokkaido Air System
+1575. Holidays Czech Airlines
+1576. Homer Air
+1577. Honduras Airlines
+1578. Hong Kong Air Cargo
+1579. Hong Kong Airlines
+1580. Hop-A-Jet
+1581. Horizon Air
+1582. Horizon Air for Transport and Training
+1583. HT Helikoptertransport
+1584. HTM Helicopter Travel Munich
+1585. Hummingbird Aviation
+1586. Humo Air
+1587. Hungarian Air Force
+1588. Hunnu Air
+1589. Hyack Air
+1590. Hydro Quebec
+1591. Hyperion Aviation
+1592. I-Fly
+1593. iAero Airways
+1594. IAS Medical
+1595. IBC Airways
+1596. Iberia
+1597. Iberia Express
+1598. Iberojet
+1599. Ibertour Servicios Aereos
+1600. Iberworld
+1601. Ibex Airlines
+1602. IBM Euroflight Operations
+1603. Ibom Air
+1604. Icar Air
+1605. Icare Franche Compte
+1606. Icejet
+1607. Icelandair
+1608. ICS-Aero
+1609. IFL Group
+1610. IKON FTO
+1611. Iliamna Air Taxi
+1612. IMP Aviation Services
+1613. ImperialJet
+1614. Independence Air
+1615. India International Airways
+1616. Indian Air Force
+1617. Indian Airlines
+1618. IndiaOne Air
+1619. Indicator Company
+1620. IndiGo
+1621. Indochina Airlines
+1622. Indonesa Air Aisa X
+1623. Indonesia Air Transport
+1624. Indonesia AirAsia
+1625. Industrias Titan
+1626. Infinit Air
+1627. Insel Air International
+1628. Instituto Cartografico de Cataluna
+1629. Intair
+1630. Intavia Limited
+1631. Intel Air Shuttle
+1632. Inter-Canadian
+1633. Interair South Africa
+1634. Interavia Airlines
+1635. InterCaribbean Airways
+1636. Intercopters
+1637. Interflight
+1638. Interisland Airlines
+1639. Interjet Helicopters
+1640. InterJet West
+1641. International Air Carrier Association
+1642. International Air Services
+1643. International Charter Services
+1644. International Committee of the Red Cross
+1645. International Jet Management
+1646. Intersky
+1647. Interstate Airline
+1648. Inversija
+1649. IPM Europe
+1650. IrAero
+1651. Iran Air
+1652. Iran Airtour
+1653. Iran Aseman Airlines
+1654. Iraqi Airways
+1655. Irish Air Corps
+1656. Irish Air Transport
+1657. Irving Oil Transport
+1658. Island Air (WP)
+1659. Island Aviation
+1660. Islena De Inversiones
+1661. Israeli Air Force
+1662. Israir Airlines
+1663. ITA Airways
+1664. Italfly
+1665. Itek Air
+1666. iXAir
+1667. Izair
+1668. Izhavia
+1669. J-Air
+1670. Jade Cargo International
+1671. JAL Express
+1672. Jambojet
+1673. Japan Air Commuter
+1674. Japan Airlines
+1675. Japan Asia Airways
+1676. Japan Transocean Air
+1677. Jasmin Airways
+1678. Jatayu Airlines
+1679. Jazeera Airways
+1680. JC Airlines
+1681. JC Bamford Excavators
+1682. JDAviation
+1683. Jeju Air
+1684. Jenney Beechcraft
+1685. Jeppesen UK
+1686. Jet Air
+1687. Jet Air Group
+1688. Jet Airways
+1689. Jet Aviation Business Jets
+1690. Jet Aviation Flight Services
+1691. Jet Charter
+1692. Jet Courier Service
+1693. Jet East International
+1694. Jet Edge
+1695. Jet Executive
+1696. Jet Express
+1697. Jet Fighter Flights
+1698. Jet Fly Airline
+1699. Jet It
+1700. Jet Link Aviation
+1701. Jet Linx Aviation
+1702. Jet Logistics
+1703. Jet-Ops
+1704. Jet Story
+1705. Jet Trans Aviation
+1706. Jet2.com
+1707. Jet4You
+1708. Jetair Caribbean
+1709. Jetalliance
+1710. Jetbee Czech
+1711. JetBlue Airways
+1712. Jetcall
+1713. Jetclub
+1714. JetConnect
+1715. Jetex Aviation
+1716. Jetflite
+1717. Jetfly Aviation
+1718. Jetkontor
+1719. Jetlines
+1720. JetNetherlands
+1721. Jetran Air
+1722. JetRight
+1723. JetsGo
+1724. JetSMART
+1725. Jetstar
+1726. Jetstar Asia Airways
+1727. Jetstar Japan
+1728. JetStream
+1729. Jetsuite Air
+1730. Jett8 Airlines Cargo
+1731. Jettime
+1732. Jettime — ICAO: JTG
+1733. Jettrain Corporation
+1734. Jetways Airlines
+1735. Jhonlin Air Transport
+1736. Jiangsu Jingdong Cargo Airlines
+1737. Jiangxi Air
+1738. Jin Air
+1739. Jivair
+1740. JMC Airlines
+1741. Job Air
+1742. Johnston Airways
+1743. Jonair
+1744. Jonika
+1745. Jordan Aviation
+1746. Jota Aviation
+1747. JoyAir
+1748. JS Aviation — ICAO: JES
+1749. JS Aviation
+1750. JSX
+1751. Ju-Air
+1752. Jubba Airways
+1753. Jump Air
+1754. Juneyao Air
+1755. Jung Sky
+1756. K-Mile Air
+1757. K S Avia
+1758. Kabo Air
+1759. KaiserAir
+1760. Kal Star Aviation
+1761. Kalitta Air
+1762. Kalitta Charters
+1763. Kalitta Charters II
+1764. Kallat El Saker Air Company
+1765. Kam Air
+1766. Kamaka Air
+1767. Kan Air
+1768. Kargo Xpress
+1769. Karthago Airlines
+1770. Kartika Airlines
+1771. Karun Airlines
+1772. Katekavia
+1773. Kato Airline
+1774. Kaz Agros Avia
+1775. Kazan Aviation Production Association
+1776. Kazan Helicopters
+1777. Kazaviaspas
+1778. Keewatin Air
+1779. Kelner Airways
+1780. Kelowna Flightcraft Air
+1781. Kendell Airlines
+1782. Kenmore Air
+1783. Kenn Borek Air
+1784. Kenya Airways
+1785. Key Lime Air
+1786. Keystone Air Services
+1787. KhabAvia
+1788. Kharkiv Airlines
+1789. Khoriv-Avia
+1790. Khors Aircompany
+1791. Kingfisher Airlines
+1792. Kingston Air Services
+1793. Kinnarps
+1794. Kirov Air Enterprise
+1795. Kish Air — ICAO: IRK
+1796. Kish Air
+1797. KlasJet
+1798. KLM
+1799. KLM Cityhopper
+1800. KM Malta Airlines
+1801. KN Helicopters
+1802. Kogalymavia Air Company
+1803. Kom Activity
+1804. Komiaviatrans State Air Enterprise
+1805. Komsomolsk-on-Amur Air Enterprise
+1806. Koob-Corp - 96 KFT
+1807. Korea Express Air
+1808. Korean Air
+1809. Kosova Airlines
+1810. Krasavia
+1811. Kremenchuk Flight College
+1812. Kuban Airlines
+1813. Kunming Airlines
+1814. Kunpeng Airlines
+1815. Kush Air
+1816. Kustbevakningen
+1817. Kuwait Airways
+1818. Kyrgyz Airlines
+1819. Kyrgyzstan
+1820. Kyrgyzstan Department of Aviation
+1821. Kyrgz General Aviation
+1822. L.J. Aviation
+1823. La Compagnie
+1824. La Costena
+1825. La Ronge Aviation Services
+1826. La Valenciana Taxi Aereo
+1827. Labcorp
+1828. LADE - Lineas Aereas Del Estado
+1829. Laker Airways
+1830. LAN Express
+1831. Lanaes Aereas Trans Costa Rica
+1832. Landsflug
+1833. Lanmei Airlines
+1834. Lao Airlines
+1835. Lao Capricorn Air
+1836. Lao Skyway
+1837. LAS Cargo
+1838. Laser Airlines
+1839. LATAM Airlines Argentina
+1840. LATAM Airlines Brasil
+1841. LATAM Airlines Chile
+1842. LATAM Airlines Colombia
+1843. LATAM Airlines Ecuador
+1844. LATAM Airlines Paraguay
+1845. LATAM Airlines Perú
+1846. LATAM Cargo Brasil
+1847. LATAM Cargo Chile
+1848. LATAM Cargo Colombia
+1849. Latvian Air Force
+1850. Lauda Europe
+1851. Laughlin Express
+1852. LC Busre
+1853. Leader
+1854. LEAV Aviation
+1855. Lebanese Air Transport
+1856. Lebanese Air Transport (Charter)
+1857. Legacy Airways
+1858. Legend Airlines
+1859. Legends Airways
+1860. Level
+1861. L'Express
+1862. LIAT
+1863. Libyan Airlines
+1864. Libyan Wings
+1865. Liebherr Aerospace
+1866. Lift
+1867. Lincoln Airlines
+1868. Lindsay Aviation
+1869. Linea Aerea de Fumig Aguas Negras
+1870. Linea De Aeroservicios
+1871. Linea Turistica Aerotuy
+1872. Lion Air
+1873. Lion Air Services
+1874. Lions-Air
+1875. Lipican Aer
+1876. Loganair
+1877. Lomas Helicopters
+1878. London City Airport Jet Centre
+1879. London Helicopter Centres
+1880. LongJiang Airlines
+1881. Longtail Aviation
+1882. Loong Air
+1883. Los Cedros Aviacion
+1884. LOT Polish Airlines
+1885. Lucky Air
+1886. Luftfahrtgesellschaft Walter
+1887. Lufthansa
+1888. Lufthansa Cargo
+1889. Lufthansa CityLine
+1890. Lufthansa Technik
+1891. Lufttransport
+1892. Lumiwings
+1893. Luxair
+1894. Luxaviation
+1895. Luxaviation Belgium
+1896. Luxaviation E.A
+1897. Luxaviation Germany
+1898. Luxaviation UK
+1899. Luxembourg Air Ambulance
+1900. Luxembourg Air Rescue
+1901. Luxwing
+1902. Lydd Air
+1903. Lynden Air Cargo
+1904. Lynx Air
+1905. Lynx Aviation
+1906. M & N Aviation
+1907. Macair Airlines
+1908. Madina Air
+1909. MAE Aircraft Management
+1910. Maersk Air Cargo
+1911. Magna Air
+1912. Magnicharters
+1913. Mahalo Air
+1914. Mahan Air
+1915. Maine Aviation
+1916. Makers Air
+1917. Malawian Airlines
+1918. Malaysia Airlines
+1919. Maldivian
+1920. Maleth-Aero
+1921. Malév
+1922. Mali Air
+1923. Malindo Air
+1924. Malmö Aviation
+1925. Malmoe Air Taxi
+1926. Malta Air
+1927. Malta MedAir
+1928. Malta Wings
+1929. Manasik Aviation
+1930. Mandala Airlines
+1931. Mandarin Airlines
+1932. Mango
+1933. Mann Yadanarpon Airlines
+1934. Manta Air
+1935. Mantrust Asahi Airways
+1936. Map Linhas Aereas
+1937. MAP-Management and Planung
+1938. Maple Air Services
+1939. Marathon Airlines
+1940. Mars RK
+1941. Marshall Aerospace
+1942. Marsland Aviation
+1943. Martin-Baker
+1944. Martinair Holland
+1945. Martinaire
+1946. Marusya Airways
+1947. mas — ICAO: MAA
+1948. Massey University School of Aviation
+1949. MASwings
+1950. Mauritania Airlines International
+1951. Mavi Gök Airlines
+1952. Max Air
+1953. Max Aviation
+1954. Maxair
+1955. Maximus Air Cargo
+1956. Maxsus-Avia
+1957. Maya Island Air
+1958. Mayair
+1959. MCA Airlines
+1960. McCall Aviation
+1961. Medavia
+1962. Mediterranean Air Freight
+1963. Medjet International
+1964. Mel Air
+1965. Menajet
+1966. Meraj Airlines
+1967. Mercury Aircourier Service
+1968. Meridian
+1969. Meridian Air Company
+1970. Meridiana
+1971. Merpati Nusantara Airlines
+1972. Mesa Airlines
+1973. Mesaba Airlines
+1974. Metro Batavia
+1975. Metrojet
+1976. Metroplis
+1977. Mex-Jet
+1978. Mexicana de Aviaci
+1979. MHS Aviation
+1980. MIA Airlines
+1981. Miami Air International
+1982. MIAT Mongolian Airlines
+1983. Mid Airlines
+1984. Middle East Airlines
+1985. Midway Airlines
+1986. Midwest Airlines
+1987. Midwest Airlines (Egypt)
+1988. Midwest Aviation
+1989. Midwest Aviation — ICAO: NIT
+1990. Midwest Aviation Division
+1991. Millardair
+1992. Mina Airline Company
+1993. Miniliner
+1994. Ministic Air
+1995. Miramichi Air Service
+1996. Mission Aviation Fellowship
+1997. MK Airline
+1998. MNG Airlines
+1999. Moçambique Expresso
+2000. Modern Logistics
+2001. Moldaeroservice
+2002. Moldavian Airlines
+2003. Mombasa Air Safari
+2004. Monarch Airlines
+2005. Montenegro Airlines
+2006. Morningstar Air Express
+2007. Moskovia Airlines
+2008. Motor Sich Airlines
+2009. Mount Cook Airlines
+2010. Mountain Air Cargo
+2011. Mountain Aviation
+2012. Mountain Flyers
+2013. Mountain Pacific Air
+2014. MSR Flug-Charter
+2015. Mudan Airlines
+2016. Multi-Aero
+2017. Multiflight
+2018. Mustique Airways
+2019. My Indo Airlines
+2020. My Jet Saver
+2021. MY Jet Xpress Airlines
+2022. MYAirline
+2023. Myanmar Airways International
+2024. Myanmar National Airlines
+2025. Myflug
+2026. MyTravel Airways
+2027. MyWay Airlines
+2028. Naft Air Lines
+2029. Naka Nihon Airlines Service
+2030. Nakheel Aviation
+2031. Naljets Limited
+2032. Nam Air
+2033. Nantucket Airlines
+2034. Nasair
+2035. National Air Charter
+2036. National Air Traffic Services
+2037. National Airlines — ICAO: NAN
+2038. National Airlines
+2039. National Airlines — ICAO: ROK
+2040. National Airways Corporation
+2041. National Grid
+2042. National Jet Express
+2043. National Jet Service
+2044. National Jet Systems
+2045. National Oceanic and Atmospheric Administration
+2046. Nationale Luchtvaartschool
+2047. Nations Air Express Inc
+2048. Natureair
+2049. Nauru Airlines
+2050. Nav Flight Planning
+2051. Navegacao Aerea De Portugal
+2052. Navegacion Servicios Aereos Canarios SA
+2053. Navtech System Support
+2054. Nayzak Air Transport
+2055. Nederlandse Kustwacht
+2056. Nefteyugansk Aviation Division
+2057. Neiltown Air
+2058. Nelson Aviation College
+2059. Neos
+2060. Nepal Airlines
+2061. Nesma Airlines
+2062. NetJets
+2063. NetJets Europe
+2064. Netjets UK
+2065. New England Airlines
+2066. New York State Police
+2067. NextJet
+2068. NHC Northern Helicopter
+2069. NHT Lineas Aereas
+2070. NHV Helicopters
+2071. Nicholas Air
+2072. Nigeria Airways
+2073. Night Express
+2074. Niki
+2075. Nile Air
+2076. Nile Valley Aviation Company
+2077. Nippon Cargo Airlines
+2078. No. 32 (The Royal) Squadron RAF
+2079. Nok Air
+2080. Nolinor Aviation
+2081. Nomad Aviation — ICAO: NMD
+2082. Nomad Aviation
+2083. Noordzee Helikopters Vlaanderen
+2084. Norcopter
+2085. Nord-Flyg
+2086. Nordic Regional
+2087. Nordic Unmanned
+2088. Nordica
+2089. NordStar
+2090. Nordwind Airlines
+2091. Norlandair
+2092. Norontair
+2093. Norse Atlantic Airways
+2094. Norsk Helikopter
+2095. Norsk Luftambulanse
+2096. North American Charters
+2097. North Atlantic Air Inc
+2098. North Cariboo Air
+2099. North Flying
+2100. North Star Aviation
+2101. North-West Air Company
+2102. North-Western Cargo International Airlines
+2103. North-Wright Airways
+2104. Northeastern Aviation Corporation
+2105. Northern Air
+2106. Northern Air Cargo
+2107. Northern Airlines Sanya
+2108. Northern Jet Management
+2109. Northern Jet Management — ICAO: NTX
+2110. Northern Thunderbird Air
+2111. Northstar Aviation
+2112. Northway Aviation
+2113. Northwest Airlines
+2114. Northwestern Air
+2115. Norwegian
+2116. Norwegian Air International (D8)
+2117. Norwegian Air Shuttle
+2118. Norwegian Air Sweden
+2119. Norwegian Long Haul AS
+2120. Nouvelair Tunisie
+2121. Nova Airways
+2122. Nova Scotia Department of Lands and Forests
+2123. Novair — ICAO: NAI
+2124. Novair
+2125. NovaJet
+2126. Novoair
+2127. Novosibirsk Aircraft Repairing Plant
+2128. Noy Aviation
+2129. Nurman Avia Indopura
+2130. Nxt Jet
+2131. Nyasa Express
+2132. Nyxair
+2133. NZ Warbirds Association
+2134. Oasis Hong Kong Airlines
+2135. Oceanair
+2136. Office Federal De'Aviation Civile
+2137. Offshore Helicopter Services
+2138. OK Aviation Group
+2139. Okay Airways
+2140. Olympic Air
+2141. Olympic Aviation
+2142. Oman Air
+2143. Omni Air International
+2144. Omni Air Transport
+2145. Omni Aviation
+2146. Omni Taxi Aereo
+2147. One Air
+2148. One Two Go Airlines
+2149. Ontario Ministry of Health
+2150. Onur Air
+2151. OpenSkies
+2152. Orange Air Sierra Leone
+2153. Orange Aviation
+2154. Orbest
+2155. Orbit Airlines
+2156. Orbit Atlantic Airways
+2157. Orbit Regional Airlines
+2158. Orebro Aviation
+2159. Orenburg Airlines
+2160. Orenburzhie
+2161. Organizacion De Transportes Aereos
+2162. Orient Airways
+2163. Orient Thai Airlines
+2164. Oriental Air Bridge — ICAO: NGK
+2165. Oriental Air Bridge
+2166. Origin Air
+2167. Ornge Air
+2168. Ortac
+2169. OSM Aviation Academy
+2170. Ostend Air College
+2171. OTT Airlines
+2172. Oulun Tilauslento
+2173. Overland Airways
+2174. Oxford Air Services
+2175. Oxford Aviation Academy
+2176. Oyonnair
+2177. Ozjet Airlines
+2178. Paccair
+2179. Pacific Air Express
+2180. Pacific Airlines
+2181. Pacific Blue
+2182. Pacific Coast Jet
+2183. Pacific Coastal Airlines
+2184. Pacific East Asia Cargo Airlines
+2185. Pacific Flier
+2186. Pacific Flight Services
+2187. Pacific Pearl Airways
+2188. Pacific Wings
+2189. Pacificair Airlines
+2190. PADAviation
+2191. Pakistan International Airlines
+2192. Pakker Avio
+2193. Pal Aerolineas
+2194. PAL Aerospace
+2195. PAL Airlines
+2196. Palestinian Airlines
+2197. Palmer Aviation
+2198. PAN Air
+2199. Pan Am World Airways
+2200. Pan American World Airways
+2201. Pan Europeenne Air Service
+2202. Pan Havacilik Ve Ticaret
+2203. Panamedia
+2204. Panaviatic
+2205. Panellenic Airlines
+2206. Pannon Air Service
+2207. Panorama Airways
+2208. Panorama Aviation
+2209. Paranair
+2210. Parata Air
+2211. Parsons Airways Northern
+2212. Pascan Aviation
+2213. PassionAir
+2214. Patria Pilot Training
+2215. Patriot Aviation Limited
+2216. Pawan Hans
+2217. PB Air
+2218. Peach Aviation
+2219. Pearl Air
+2220. Pecotox Air
+2221. Pegas Fly
+2222. Pegasus Airlines
+2223. Pegasus Elite Aviation
+2224. Pegasus Helicopters
+2225. Pel-Air
+2226. Pelican Express
+2227. Pelita Air
+2228. Pen-Avia
+2229. Peninsula Airways
+2230. People's
+2231. Performance Air
+2232. Perimeter Aviation
+2233. Petroleos Mexicanos
+2234. Petroleum Air Service
+2235. Petropavlovsk-Kamchatsky Air
+2236. Phenix Aviation
+2237. PHI
+2238. Philippine Airlines
+2239. Philippines AirAsia
+2240. Phoebus Apollo Aviation
+2241. Phoenix Air
+2242. Phoenix Air Group
+2243. Phoenix Air Lines
+2244. Phuket Air
+2245. Piedmont Airlines (1948-1989)
+2246. Pilatus Flugzeugbau
+2247. Pilot Flight Academy
+2248. Pim Air
+2249. Pineapple Air
+2250. Pittsburgh Jet Center
+2251. Pivot Airlines
+2252. PixAir Survey
+2253. PlaneSense
+2254. Planet Airways
+2255. Platoon Aviation
+2256. Play
+2257. PLM Dollar Group
+2258. Ploizeihubschrauberstaffel Hamburg
+2259. PLUNA
+2260. Plus Ultra
+2261. PMTair
+2262. PNG Air
+2263. Pobeda
+2264. Polar Air Cargo
+2265. Polar Airlines
+2266. Polet
+2267. Police Aux Frontiers
+2268. Polish Air Force
+2269. Polish Medical Air Rescue
+2270. Polish Navy
+2271. Polizeifliegerstaffel Nordrhein-Westfalen
+2272. Polizeihibschrauberstaffel Neidersachsen
+2273. Polizeihubschrafterstaffel Rheinland-Pfalz
+2274. Polizeihubschrauberstaffel Baden-Wurtemberg
+2275. Polizeihubschrauberstaffel Bayern
+2276. Polizeihubschrauberstaffel Brandenburg
+2277. Polizeihubschrauberstaffel Hessen
+2278. Polizeihubschrauberstaffel Thuringen
+2279. Polo Aviation
+2280. Polynesian Air-Ways
+2281. Porter Airlines
+2282. Portugalia
+2283. Portuguese Air Force
+2284. Portuguese Navy
+2285. Poste Air Cargo
+2286. Pouya Air
+2287. Pradhaan Air Express
+2288. Prairie Flying Service
+2289. Pratt and Whitney
+2290. Precision Air
+2291. Precision Airlines
+2292. Premier Private Jets
+2293. Presidential Aviation
+2294. Priester Aviation
+2295. Primaris Airlines
+2296. Prince Aviation
+2297. Prince Edward Air
+2298. Priority Air Transport
+2299. Privaira
+2300. Privatair
+2301. Private Jets
+2302. Private Wings
+2303. Privilege Style
+2304. ProAir Aviation
+2305. Proflight Zambia
+2306. Promotora Industria Totolapa
+2307. Propair
+2308. Proteus Helicopteres
+2309. Provincial Express
+2310. PSA Airlines
+2311. PTL Luftfahrtunternehemen
+2312. Pyramid Air Lines
+2313. QA Aviation
+2314. Qantas
+2315. Qatar Airways
+2316. Qatar - Amiri Flight
+2317. Qatar Executive
+2318. Qazaq Air
+2319. Qeshm Air
+2320. Qeshm Airlines
+2321. QinetiQ
+2322. QinetiQ / Empire Test Pilots School
+2323. Qingdao Airlines
+2324. Qingdao Jiutian International Flight Academy
+2325. Quest Diagnostics
+2326. Quick Air Jet Charter
+2327. Quick Airways Holland
+2328. Quikjet Cargo Airlines
+2329. RAF-Avia
+2330. Rainbow Air Canada
+2331. Rainbow Air (RAI)
+2332. RAK Airways
+2333. Ravenair
+2334. Ravn Alaska
+2335. Raya Airways
+2336. Raytheon Aircraft Company
+2337. Raytheon Corporate Jets
+2338. Real Aeroclub De Ternerife
+2339. Real Tonga Airline
+2340. Rectimo Air Transports
+2341. Red Air
+2342. Red Arrows Display Squadron
+2343. Red Sea Airlines
+2344. Red Sky Ventures
+2345. Red Star
+2346. Red Wings
+2347. Redhill Aviation
+2348. Redstar Aviation
+2349. Reeve Aleutian Airways
+2350. REGA Swiss Air-Ambulance
+2351. Regio Air
+2352. Region Air
+2353. Régional
+2354. Regional 1
+2355. Regional Air Lines
+2356. Regional Air Services
+2357. Reliant Air
+2358. Renan
+2359. Renegade Air
+2360. Rennia Aviation
+2361. Reno Air
+2362. Republic Airways
+2363. Republic Express Airlines
+2364. Republic of Singapore Air Force
+2365. Rex
+2366. Rhoades Aviation
+2367. Richland Aviation
+2368. Richmor Aviation
+2369. Rico Linhas A
+2370. Rijnmond Air Services
+2371. Rikspolisstyrelsen
+2372. Rimbun Air
+2373. Rio Grande Air
+2374. RiseAir
+2375. Riyadh Air
+2376. Roadair Lines
+2377. Roblex Aviation
+2378. Rolls-Royce Limited
+2379. Rolls-Royce plc
+2380. Romanian Air Force
+2381. Romavia
+2382. ROMCargo Airlines
+2383. Ross Aviation
+2384. Rossair
+2385. Rossair Europe
+2386. Rossiya
+2387. Rossiya - Special Flight Squadron
+2388. Rotana Jet
+2389. Rotormotion
+2390. Royal Air Force
+2391. Royal Air Force — ICAO: RRF
+2392. Royal Air Force — ICAO: RRR
+2393. Royal Air Force — ICAO: SHF
+2394. Royal Air Force of Oman
+2395. Royal Air Freight
+2396. Royal Air Maroc
+2397. Royal Australian Air Force
+2398. Royal Aviation Express
+2399. Royal Brunei Airlines
+2400. Royal Canadian Air Force
+2401. Royal Jet
+2402. Royal Jordanian
+2403. Royal Jordanian Air Force
+2404. Royal Khmer Airlines
+2405. Royal Navy
+2406. Royal Netherlands Air Force
+2407. Royal New Zealand Air Force
+2408. Royal Norwegian Air Force
+2409. Royal Saudi Air Force
+2410. Royalair Philippines
+2411. Rubystar
+2412. Ruili Airlines
+2413. RUS Aviation
+2414. Rusair JSAC
+2415. Rusline
+2416. Russia - Ministry of Emergency Situations (MChS)
+2417. Russian Federation Air Force
+2418. Russian Sky Airlines
+2419. Rutaca Airlines
+2420. RVL Aviation
+2421. RwandAir
+2422. RWL German Flight Academy
+2423. Ryan Air Service
+2424. Ryan Air (USA)
+2425. Ryan International Airlines
+2426. Ryanair
+2427. S-Air
+2428. S.K. Logistics
+2429. S.P. Aviation
+2430. S7 Airlines
+2431. SA Airlink Regional
+2432. SAAB Aircraft
+2433. SAAB Nyge Aero
+2434. Sabah Air
+2435. Sabang Merauke Raya Air Charter
+2436. Sabre Pacific
+2437. SADELCA - Sociedad Aerea Del Caqueta
+2438. Safarilink Aviation
+2439. Saga Airlines
+2440. Sagolair Transportes Ejecutivos
+2441. Saha Airlines
+2442. Sahara Airlines
+2443. Sahel Aviation Service
+2444. Sair Aviation
+2445. SalamAir
+2446. Salzburg Jet Aviation
+2447. SAM Colombia
+2448. Sama Airlines
+2449. Samara Airlines
+2450. Samoa Airways
+2451. San Juan Airlines
+2452. San Marino Executive Aviation
+2453. Sansa
+2454. Santa Barbara Airlines
+2455. Saratov Aviation Division
+2456. Sardinian Sky Service
+2457. SAS Connect
+2458. SATA Air Acores
+2459. Satena
+2460. Saudia
+2461. Saurya Airlines
+2462. Sawyer Aviation
+2463. SaxonAir
+2464. Scandinavian Airlines
+2465. Scanwings
+2466. SCAT Airlines
+2467. Scenic Airlines
+2468. Scoot — ICAO: SCO
+2469. Scoot
+2470. ScotAirways
+2471. Seaborne Airlines
+2472. Seagle Air
+2473. SEair International
+2474. SeaPort Airlines
+2475. Searca
+2476. Search and Rescue 22
+2477. Secretaria de Marina
+2478. Sefofane Air Charters
+2479. Selkirk Remote Sensing
+2480. Sella Aviation
+2481. Semeyavia
+2482. Semitool Europe
+2483. Sepehran Airlines
+2484. Serair Transworld Press
+2485. Serene Air
+2486. Servair
+2487. Servicio De Viglancia Aerea Del Ministerio De Seguridad Publica
+2488. Servicios Aerecs Del Sol
+2489. Servicios Aereos Del Norte
+2490. Servicios Aereos Ejecutivos Saereo
+2491. Servicios Aereos Gadel
+2492. Servicios Aereos Gana
+2493. Servicios Aereos Luce
+2494. Servicios Aereos Nacionales (SAN)
+2495. Servicios Aereos Profesionales
+2496. Servicios Aereos Saar
+2497. Servicios Aereos Slainte
+2498. Servicios Aereos Sunset
+2499. Servicios Aereos Tribasa
+2500. Servicios Especiales Del Pacifico Jalisco
+2501. Servicios Intergrales De Aviacion
+2502. Seulawah Nad Air
+2503. Sevenair
+2504. Sevenair — ICAO: SEN
+2505. Severstal Aircompany
+2506. SF Airlines
+2507. Shaheen Air International
+2508. Shandong Airlines
+2509. Shanghai Airlines
+2510. Shanxi Airlines
+2511. Shell Aircraft
+2512. Sheltam Aviation
+2513. Shenzhen Airlines
+2514. Sheremetyevo-Cargo
+2515. Shirak Avia
+2516. Shooter Air Courier
+2517. Shovkoviy Shlyah
+2518. Shree Airlines
+2519. Shuttle America
+2520. Siam GA
+2521. Sibaviatrans
+2522. Sichuan Airlines
+2523. Sideral Linhas Aereas
+2524. Sierra Pacific Airlines
+2525. Sierra West Airlines
+2526. Silesia Air
+2527. Silk Way Airlines
+2528. Silk Way West Airlines
+2529. SilkAir
+2530. Silver Air
+2531. Silver Air — ICAO: SLD
+2532. Silver Airways
+2533. Silver Cloud Air
+2534. Silverhawk Aviation
+2535. Silverjet
+2536. Silverstone Air Services
+2537. Simrik Airlines
+2538. Singapore Airlines
+2539. Singapore Airlines Cargo
+2540. Sino Jet
+2541. Sirio
+2542. Sirius Aero
+2543. SKS Airways
+2544. Sky Airline
+2545. Sky Angkor Airlines
+2546. Sky Bahamas
+2547. Sky Bus
+2548. Sky Cana
+2549. Sky Europe Airlines
+2550. SKY express
+2551. Sky Express — ICAO: SXR
+2552. Sky Helicopteros
+2553. Sky Jet
+2554. Sky King
+2555. Sky Lease Cargo
+2556. Sky Limo Corporation
+2557. Sky Mali
+2558. Sky Prime Aviation
+2559. Sky Quest
+2560. Sky Vision Airlines
+2561. Sky Way Air
+2562. SkyAlps
+2563. Skyborne Airline Academy
+2564. Skybus
+2565. SkyCare
+2566. Skycraft Air Transport
+2567. SkyEurope
+2568. Skygate
+2569. SKYhigh Dominicana
+2570. SkyJet Airlines
+2571. Skyline Ulasim Ticaret A.S.
+2572. SkyLink Express
+2573. Skymark Airlines
+2574. Skyplan Services
+2575. Skypower Express Airways
+2576. Skyservice Business Aviation
+2577. Skyside
+2578. Skystar Airways
+2579. Skytaxi
+2580. Skytrans
+2581. SkyUp Airlines
+2582. Skywalk Airlines
+2583. Skyward Express
+2584. Skyway Enterprises
+2585. Skyways Express
+2586. Skywest Airlines — ICAO: OZW
+2587. SkyWest Airlines
+2588. Slam Lavori Aerei
+2589. Slate Falls Airways
+2590. Sloane Helicopters
+2591. Slok Air Gambia
+2592. Slovak Air Force
+2593. Slovak Airlines
+2594. Slovak Government Flying Service
+2595. Slovak National Aeroclub
+2596. Slovenian Armed Forces
+2597. SMA Airlines
+2598. Smart Aviation
+2599. Smart Jet
+2600. Smartavia
+2601. Smartline
+2602. SmartLynx
+2603. Smartwings
+2604. Sobel Airlines of Ghana
+2605. Soko Aviation
+2606. Sol Lineas Aereas
+2607. Solairus Aviation
+2608. Solar Air
+2609. Solar Cargo
+2610. Solaseed Air
+2611. Solent Flight
+2612. Solenta Aviation
+2613. Solinair
+2614. Solomon Airlines
+2615. Somon Air
+2616. Sonair Servico Aereo
+2617. Sonnig SA
+2618. SOS Helikoptern Gotland
+2619. Sounds Air
+2620. South African Airways
+2621. South African Express
+2622. South Airlines
+2623. South-Airlines — ICAO: STH
+2624. South American Airlines
+2625. South Asian Airlines
+2626. South Central Air
+2627. South East Asian Airlines
+2628. South West Air
+2629. Southeast Express Airlines
+2630. Southern Air
+2631. Southern Air Charter
+2632. Southern Airways
+2633. Southern Airways Express
+2634. Southern Airways Express — ICAO: LTD
+2635. Southern Aviation
+2636. Southern Cross International
+2637. Southern Seaplane
+2638. Southjet
+2639. Southwest Airlines
+2640. Southwind Airlines
+2641. Sowind Air
+2642. Spanair
+2643. Spanish Air Force
+2644. Sparfell France
+2645. Sparfell Luftfahrt
+2646. Spartan College of Aeronautics and Technology
+2647. Specialist Aviation Services
+2648. Specsavers Aviation
+2649. Speedwings
+2650. SpiceJet
+2651. Spike Airlines
+2652. Spirit Airlines
+2653. SpiritJets
+2654. Spring Airlines
+2655. Spring Japan
+2656. Springbank Aviation
+2657. Springdale Air Service
+2658. SprintAir
+2659. SriLankan Airlines
+2660. Sriwijaya Air
+2661. St Barth Commuter
+2662. St Barth Executive
+2663. STA-MALI
+2664. Stabo Air
+2665. STAC Swiss Government Flights
+2666. Stadium City Limited
+2667. STAjets
+2668. Stapleford Flight Centre
+2669. Star Air
+2670. Star Air — ICAO: URJ
+2671. Star Air Cargo
+2672. Star East Airlines
+2673. Star Peru
+2674. Star Wings
+2675. Star Work Sky
+2676. Star XL German Airlines
+2677. Starair
+2678. Starflyer
+2679. Starlink Aviation
+2680. Starlite Aviation
+2681. Starlux Airlines
+2682. Starspeed
+2683. State Flight Academy of Ukraine
+2684. Stateswest Airlines
+2685. Steinman Aviation
+2686. Sterling Airways
+2687. Sterling Aviation
+2688. STP Airways
+2689. Styrian Airways
+2690. Sud Airlines
+2691. Sudan Airways
+2692. Summit Air
+2693. Summit Aviation
+2694. Sun-Air
+2695. Sun Air Aviation Services
+2696. Sun Country Airlines
+2697. Sun D'Or
+2698. Sun Freight Logistics
+2699. Sun PhuQuoc Airways
+2700. Sunair 2001
+2701. Sunair Aviation
+2702. Sunclass Airlines
+2703. Sundair
+2704. Sundance Air
+2705. Sundorph Aeronautical Corporation
+2706. Sundt Air
+2707. Sundt Air — ICAO: MDT
+2708. SunExpress
+2709. Sunkar Air
+2710. Sunrise Airways
+2711. Sunstate Airlines
+2712. Sunwest Airlines
+2713. Sunwest Aviation
+2714. Sunwing Airlines
+2715. Suparna Airlines
+2716. Super Air Jet
+2717. Surf Air
+2718. Surinam Airways
+2719. Surninam International Victory Airline
+2720. Susi Air
+2721. Svenska Direktflyg
+2722. Svenskt Ambulansflyg
+2723. Swazi Express Airways
+2724. Swaziland Airlink
+2725. Swe Fly
+2726. Sweden - Swedish Maritime Administration
+2727. Swedish Armed Forces
+2728. Swedish Civil Aviation Administration
+2729. SwedJet Airways
+2730. Swift Copters
+2731. Swiftair
+2732. Swiss Air-Ambulance
+2733. Swiss Air Force
+2734. Swiss Flight Services
+2735. Swiss International Air Lines
+2736. Swiss Jet
+2737. Swissboogie Parapro
+2738. Switfair Cargo
+2739. Swoop
+2740. SXM Airways
+2741. Sylt Air
+2742. Syncrude Canada
+2743. Synergy Aviation
+2744. Syphax Airlines
+2745. Syrian Airlines
+2746. T.J. Air
+2747. TAAG Angola Airlines
+2748. TAB Cargo
+2749. TAB Express International
+2750. Taban Air Lines
+2751. Taban Airlines
+2752. TACA De Honduras
+2753. TAES Transportes Aereos de El Salvador
+2754. TAF Helicopters
+2755. TAF-Linhas Aereas
+2756. Taftan Airlines
+2757. TAG Aviation — ICAO: FPG
+2758. TAG Aviation
+2759. TAG Aviation Asia
+2760. TAG Aviation Espana
+2761. TAG Aviation Malta
+2762. TAG Aviation USA
+2763. TAG Farnborough Airport
+2764. TagAirlines
+2765. Tailwind Air
+2766. Tailwind Airlines
+2767. Tajik Air
+2768. Talon Air
+2769. TAME
+2770. Tamir Airways
+2771. Tanana Air Service
+2772. Tandem Aero
+2773. TAP Air Portugal
+2774. TAPSA Transportes Aereos Petroleros
+2775. Taquan Air Services
+2776. TAR Aerolineas
+2777. Tarco Aviation
+2778. TAROM
+2779. Tashkent Aircraft Production Corporation
+2780. Tassili Airlines
+2781. Tatarstan Airlines
+2782. Tatra JET
+2783. Tauranga Aer Club
+2784. Taxi Air Fret
+2785. Tayside Aviation
+2786. Tbilisi Airways
+2787. Tbilisi Aviation University
+2788. TDA Toa Domestic Airlines
+2789. Tech-Mont Helicopter Company
+2790. Terra Avia
+2791. Tesis
+2792. Tex Star Air Freight
+2793. Texair Charter
+2794. Texas Spirit
+2795. Texel Air
+2796. Tez Jet Airlines
+2797. Thai AirAsia
+2798. Thai Airways International
+2799. Thai Flying Service
+2800. Thai Lion Air
+2801. Thai Smile
+2802. Thai Vietjet Air
+2803. The Amiri Flight
+2804. The Little Jet Company
+2805. Thomas Cook Airlines
+2806. Thomas Cook Airlines — ICAO: TCX
+2807. Thrive
+2808. Thunder Airlines
+2809. Thyssen Krupp AG
+2810. Tianjin Air Cargo
+2811. Tianjin Airlines
+2812. Tiara Air
+2813. Tibet Airlines
+2814. Tigerair Taiwan
+2815. Tikal Jets Airlines
+2816. Timberline Air
+2817. Time Air
+2818. Titan Airways
+2819. TNT Airways
+2820. Toll Aviation
+2821. Top Air
+2822. Total Linhas Aereas
+2823. Totavia
+2824. Toumai Air Tchad
+2825. Toyo Aviation
+2826. Trade Air
+2827. Tradewind Aviation
+2828. Tradewinds Airlines
+2829. Trans Air Congo
+2830. Trans Am Compania
+2831. Trans American Airlines (Trans Am)
+2832. Trans Atlantis
+2833. Trans Continental Airlines
+2834. Trans Euro Air
+2835. Trans Guyana Airways
+2836. Trans Island Airways
+2837. Trans Maldivian Airways
+2838. Trans Mediterranean Airlines
+2839. Trans Midwest Airlines
+2840. Trans Nation Airways
+2841. Trans Sayegh Airport Services
+2842. Trans States Airlines
+2843. Trans World Express
+2844. Transaero Airlines
+2845. Transafrik International
+2846. Transair — ICAO: GTS
+2847. Transair
+2848. Transair France
+2849. Transairways
+2850. TransAsia Airways
+2851. Transaustralian Air Express
+2852. Transavia
+2853. Transavia Denmark
+2854. Transavia France
+2855. Transaviabaltika
+2856. Transaviaexport Airlines
+2857. TransBrasil Airlines
+2858. Transcarga Intl Airways
+2859. Transglobal Airways Corporation
+2860. Transmed Airlines
+2861. TransNusa
+2862. Transporte del Caribe
+2863. Transportes Aereos Pegaso
+2864. Transwings
+2865. Trast Aero
+2866. Travel Express Aviation Services
+2867. Travel International Air Charters
+2868. Travel Service
+2869. Travelair
+2870. Trigana Air
+2871. Trinity Airways
+2872. TRIP Linhas A
+2873. Triton Airlines
+2874. Tropic Air
+2875. Tsaradia
+2876. TUI Airlines Belgium
+2877. TUI Airways
+2878. TUI fly Belgium
+2879. TUI fly Deutschland
+2880. TUI fly Netherlands
+2881. TUI fly Nordic
+2882. Tulip Air
+2883. Tulpar Air
+2884. TUM AeroCarga
+2885. Tunisair
+2886. Tunisair Express
+2887. Tunisavia
+2888. Turan Air
+2889. Turbot Air Cargo
+2890. Turdus Airways
+2891. Turk Hava Kurumu Hava Taksi Isletmesi
+2892. Turkish Air Force
+2893. Turkish Airlines
+2894. Turkmenistan Airlines
+2895. Turkuaz Airlines
+2896. Turpial Airlines
+2897. Turtle Airways
+2898. Tus Airways
+2899. Twin Jet
+2900. Twinjet Aircraft Sales
+2901. Tyrol Air Ambulance
+2902. Tyrolean Airways
+2903. Tyrolean Jets & Services
+2904. Uganda Air Cargo
+2905. Uganda Airlines — ICAO: UGA
+2906. Uganda Airlines
+2907. Ukraine Air Alliance
+2908. Ukraine Air Enterprise
+2909. Ukraine International Airlines
+2910. Ukrainian Helicopters
+2911. ULS Airlines Cargo
+2912. Ultimate Air Shuttle
+2913. Ultra Air
+2914. UM Airlines
+2915. UNI Air
+2916. Uni-Fly
+2917. Unijet
+2918. Union Africaine des Transports
+2919. Union Aviation
+2920. United Airlines
+2921. United Arab Emirates Air Force
+2922. United Eagle
+2923. United Kingdom Civil Aviation Authority
+2924. United Kingdom Civil Aviation Authority — ICAO: SDS
+2925. United Nations
+2926. United States Air Force
+2927. United States Coast Guard Auxiliary
+2928. United States Department Of Agriculture
+2929. United States - US Forest Service
+2930. Universal Air
+2931. University of North Dakota
+2932. Uniworld Air Cargo
+2933. UPS Airlines
+2934. UR Airlines
+2935. Ural Airlines
+2936. Urumqi Airlines
+2937. US Air Force
+2938. US-Bangla Airlines
+2939. US Express
+2940. USA Jet Airlines
+2941. USA3000 Airlines
+2942. UTair
+2943. UVT Aero
+2944. V Air
+2945. Valair
+2946. Valair AG (Helicoptere)
+2947. Valan Limited
+2948. Valfell-Verkflug
+2949. Valletta Airlines
+2950. Valljet
+2951. Valuair
+2952. ValueJet
+2953. ValueJet — ICAO: VJA
+2954. Van Air Europe
+2955. Vanilla Air
+2956. Varesh Airlines
+2957. Varig Log
+2958. Vasco
+2959. Venescar Internacional
+2960. Venezolana
+2961. Ventura
+2962. VeriJet
+2963. Via Air
+2964. Viaggio Air
+2965. Vibroair Flugservice
+2966. VICA - Viacao Charter Aereos
+2967. Vieques Air Link
+2968. VietJet Air
+2969. Vietnam Airlines
+2970. Vietravel Airlines
+2971. Viking Airlines
+2972. Viking Hellas
+2973. VIM Airlines
+2974. VIP Air
+2975. Virgin America
+2976. Virgin Atlantic
+2977. Virgin Australia
+2978. Virgin Express
+2979. Virginwings
+2980. Vision Air International
+2981. Vision Airlines (V2)
+2982. VistaJet
+2983. Vistara
+2984. Viva
+2985. VivaColombia
+2986. Vladivostok Air
+2987. VLM Airlines
+2988. VoePass Linhas Aereas
+2989. Volare Aviation
+2990. Volaris
+2991. Volaris Costa Rica
+2992. Volaris El Salvador
+2993. Volato
+2994. Volga-Dnepr Airlines
+2995. Vologda State Air Enterprise
+2996. Volotea
+2997. Voluxis
+2998. Voyage Air
+2999. Voyageur Airways
+3000. Vuela Bus
+3001. Vueling
+3002. Vuelos Internos Privados VIP
+3003. VW Air Service
+3004. Walter I Linkoping
+3005. Wamos Air
+3006. Wapiti Aviation
+3007. Warbelows Air Ventures
+3008. Wasaya Airways
+3009. WDL Aviation
+3010. WebJet Linhas A
+3011. Welch Aviation
+3012. Welcome Air
+3013. Wermlandsflyg AB
+3014. West African Airlines
+3015. West Air
+3016. West Air Luxembourg
+3017. West Air Sweden
+3018. West Atlantic
+3019. West Coast Airlines
+3020. West Coast Charters
+3021. Westair Aviation
+3022. Westair Industries
+3023. Western Air
+3024. Western Air Express
+3025. Western Aircraft
+3026. Western Global Airlines
+3027. Western Pacific Airlines
+3028. WestJet
+3029. WestJet Encore
+3030. Westland Helicopters
+3031. Wheels Up
+3032. White
+3033. White Eagle Aviation
+3034. Whitejets
+3035. Wideroe
+3036. Wiggins Airways
+3037. Wiking Helikopter Service
+3038. Williams Grand Prix Engineering
+3039. Winair
+3040. Wind Jet
+3041. Windrose Air Jetcharter
+3042. Windrose Airlines
+3043. Wingo
+3044. Wings Air
+3045. Wings Aviation
+3046. Wings of Lebanon Aviation
+3047. Winlink
+3048. Wizz Air
+3049. Wizz Air Abu Dhabi
+3050. Wizz Air Hungary
+3051. Wizz Air UK
+3052. World Airways
+3053. World Atlantic Airlines
+3054. World Cargo Airlines
+3055. World2Fly
+3056. Worldwide Air Charter Systems
+3057. Worldwide Jet Charter
+3058. Wright Air Lines
+3059. Wright Air Service
+3060. Wycombe Air Centre
+3061. XAIR USA
+3062. Xclusive Jet Charter Limited
+3063. Xerox Corporation
+3064. Xfly
+3065. XiamenAir
+3066. XL Airways France
+3067. Xo — ICAO: XOJ
+3068. Xtra Airways
+3069. Yakutia Airlines
+3070. Yamal Airlines
+3071. YanAir
+3072. Yellow Wings Air Services
+3073. Yemenia
+3074. Yeti Airlines
+3075. YTO Cargo Airlines
+3076. Yuzhmashavia
+3077. Zagros Airlines
+3078. Zambezi Airlines
+3079. Zambia Airways
+3080. Zambian Airways
+3081. Zanair
+3082. Zenflight
+3083. Zenith Aviation
+3084. Zetavia
+3085. Zhez Air
+3086. Zil Air
+3087. Zimex Aviation
+3088. ZIPAIR
+3089. Zuliana de Aviacion
+3090. ZYB Lily Jet
+
+FAQAT ICAO KODI BILAN CHAQIRILADIGAN QO‘SHIMCHA LOGOLAR — 3091–3991
+Bu 901 ta logoning ishonchli kompaniya nomi katalogda yo‘q; 3-qatorga kodni yozing.
+
+3091. AAE
+3092. ACH
+3093. ACJ
+3094. AFF
+3095. AFM
+3096. AGD
+3097. AGI
+3098. AGS
+3099. AJD
+3100. AJH
+3101. AJQ
+3102. AJZ
+3103. AKS
+3104. AKU
+3105. APN
+3106. ARN
+3107. ATO
+3108. AVL
+3109. AWH
+3110. AXA
+3111. AXJ
+3112. AXO
+3113. AYC
+3114. AYG
+3115. AYH
+3116. AYJ
+3117. AZD
+3118. AZH
+3119. AZJ
+3120. BBF
+3121. BBI
+3122. BBN
+3123. BBQ
+3124. BBW
+3125. BCG
+3126. BCO
+3127. BCP
+3128. BCU
+3129. BDI
+3130. BDV
+3131. BDX
+3132. BEG
+3133. BEJ
+3134. BEN
+3135. BEV
+3136. BEY
+3137. BFT
+3138. BFX
+3139. BGB
+3140. BGE
+3141. BGN
+3142. BGS
+3143. BGX
+3144. BHK
+3145. BHZ
+3146. BIA
+3147. BIX
+3148. BJV
+3149. BKE
+3150. BKK
+3151. BKN
+3152. BKO
+3153. BKS
+3154. BKT
+3155. BLD
+3156. BMG
+3157. BMS
+3158. BMT
+3159. BNA
+3160. BNH
+3161. BNJ
+3162. BNY
+3163. BOB
+3164. BOG
+3165. BPC
+3166. BPH
+3167. BRC
+3168. BRI
+3169. BSF
+3170. BSO
+3171. BTB
+3172. BTO
+3173. BTZ
+3174. BUF
+3175. BUG
+3176. BUY
+3177. BWD
+3178. BWJ
+3179. BWM
+3180. BXJ
+3181. BYD
+3182. BYF
+3183. BYG
+3184. BZP
+3185. BZQ
+3186. BZY
+3187. CBW
+3188. CBX
+3189. CCJ
+3190. CCO
+3191. CCS
+3192. CCT
+3193. CDQ
+3194. CDX
+3195. CEU
+3196. CEZ
+3197. CIN
+3198. CJM
+3199. CMB
+3200. CMV
+3201. CNV
+3202. COB
+3203. COS
+3204. CPP
+3205. CPU
+3206. CSR
+3207. CTB
+3208. CTF
+3209. CTX
+3210. CUJ
+3211. CVD
+3212. CVZ
+3213. CWG
+3214. CXK
+3215. CXM
+3216. DAZ
+3217. DBP
+3218. DBT
+3219. DCF
+3220. DCU
+3221. DCW
+3222. DEC
+3223. DGJ
+3224. DGP
+3225. DHR
+3226. DKR
+3227. DLN
+3228. DLY
+3229. DMB
+3230. DMD
+3231. DMJ
+3232. DMN
+3233. DMQ
+3234. DMR
+3235. DOG
+3236. DOK
+3237. DOS
+3238. DPA
+3239. DPH
+3240. DPS
+3241. DRF
+3242. DRZ
+3243. DSW
+3244. DTL
+3245. DTO
+3246. DWC
+3247. DWG
+3248. DXE
+3249. DZD
+3250. EAJ
+3251. EAO
+3252. EAW
+3253. EBS
+3254. EBV
+3255. EDV
+3256. EDY
+3257. EEF
+3258. EEL
+3259. EES
+3260. EFF
+3261. EFW
+3262. EFX
+3263. EGE
+3264. EGW
+3265. EHC
+3266. EJE
+3267. EJU
+3268. EKG
+3269. EKT
+3270. EKY
+3271. ELE
+3272. ELF
+3273. ELI
+3274. ELN
+3275. ELZ
+3276. EMC
+3277. EML
+3278. EMO
+3279. EMZ
+3280. ENF
+3281. ENG
+3282. EPI
+3283. EPJ
+3284. EPR
+3285. EQE
+3286. EQR
+3287. ERA
+3288. ERN
+3289. ERU
+3290. ESD
+3291. ESP
+3292. ETJ
+3293. EUS
+3294. EVJ
+3295. EVK
+3296. EVL
+3297. EVQ
+3298. EVY
+3299. EWE
+3300. EWL
+3301. EXD
+3302. EYT
+3303. EZD
+3304. EZS
+3305. EZX
+3306. FAQ
+3307. FBB
+3308. FBC
+3309. FBG
+3310. FBN
+3311. FBS
+3312. FBX
+3313. FBY
+3314. FCG
+3315. FCH
+3316. FCJ
+3317. FDC
+3318. FDJ
+3319. FDK
+3320. FDU
+3321. FDZ
+3322. FEA
+3323. FEN
+3324. FET
+3325. FFE
+3326. FGB
+3327. FGE
+3328. FGO
+3329. FGR
+3330. FHG
+3331. FHM
+3332. FHR
+3333. FHV
+3334. FIB
+3335. FIE
+3336. FIS
+3337. FIZ
+3338. FJA
+3339. FJB
+3340. FJK
+3341. FMA
+3342. FMF
+3343. FMI
+3344. FMK
+3345. FNI
+3346. FNS
+3347. FOA
+3348. FOE
+3349. FOH
+3350. FOO
+3351. FOZ
+3352. FPC
+3353. FPE
+3354. FPI
+3355. FRB
+3356. FRH
+3357. FRO
+3358. FRS
+3359. FRV
+3360. FSJ
+3361. FSS
+3362. FSY
+3363. FTD
+3364. FTK
+3365. FTN
+3366. FTO
+3367. FTT
+3368. FTZ
+3369. FUU
+3370. FVK
+3371. FWR
+3372. FXJ
+3373. FXP
+3374. FXW
+3375. FXZ
+3376. FYC
+3377. FYL
+3378. FYW
+3379. GAW
+3380. GBF
+3381. GBQ
+3382. GCH
+3383. GCI
+3384. GCL
+3385. GCM
+3386. GCT
+3387. GCW
+3388. GCY
+3389. GDM
+3390. GDS
+3391. GDY
+3392. GEO
+3393. GEX
+3394. GGG
+3395. GGW
+3396. GHK
+3397. GIN
+3398. GJI
+3399. GJW
+3400. GKY
+3401. GLH
+3402. GLV
+3403. GLX
+3404. GMD
+3405. GMN
+3406. GOZ
+3407. GRF
+3408. GRM
+3409. GSE
+3410. GSF
+3411. GSH
+3412. GSI
+3413. GSN
+3414. GST
+3415. GWR
+3416. GWZ
+3417. GYS
+3418. GZQ
+3419. GZR
+3420. HCF
+3421. HCG
+3422. HCK
+3423. HCR
+3424. HCT
+3425. HCV
+3426. HCX
+3427. HDB
+3428. HDL
+3429. HDM
+3430. HDT
+3431. HEE
+3432. HEF
+3433. HEH
+3434. HEP
+3435. HES
+3436. HEZ
+3437. HFA
+3438. HFD
+3439. HFJ
+3440. HFL
+3441. HFM
+3442. HHK
+3443. HIL
+3444. HKJ
+3445. HKO
+3446. HKW
+3447. HLL
+3448. HLY
+3449. HMZ
+3450. HNJ
+3451. HNL
+3452. HNW
+3453. HOG
+3454. HON
+3455. HOP
+3456. HOV
+3457. HPK
+3458. HPN
+3459. HPP
+3460. HRC
+3461. HRD
+3462. HRV
+3463. HSH
+3464. HSZ
+3465. HTK
+3466. HTU
+3467. HUE
+3468. HUN
+3469. HWA
+3470. HWH
+3471. HWK
+3472. HWS
+3473. HYS
+3474. HYY
+3475. IAT
+3476. IEI
+3477. IFG
+3478. IFJ
+3479. IFM
+3480. IFY
+3481. IGM
+3482. IGY
+3483. IHC
+3484. IHP
+3485. IJR
+3486. ILD
+3487. ILE
+3488. ILM
+3489. ILU
+3490. IMC
+3491. IMD
+3492. IMS
+3493. INI
+3494. INJ
+3495. IPO
+3496. ISA
+3497. ISP
+3498. ISU
+3499. ITI
+3500. ITM
+3501. IWL
+3502. JAP
+3503. JBD
+3504. JBE
+3505. JBW
+3506. JCO
+3507. JCY
+3508. JDE
+3509. JDS
+3510. JFE
+3511. JFV
+3512. JGA
+3513. JGJ
+3514. JGL
+3515. JIG
+3516. JKA
+3517. JKN
+3518. JKR
+3519. JKT
+3520. JLL
+3521. JMH
+3522. JMK
+3523. JML
+3524. JNJ
+3525. JNS
+3526. JNX
+3527. JPB
+3528. JPJ
+3529. JPL
+3530. JPT
+3531. JPV
+3532. JRH
+3533. JSD
+3534. JSF
+3535. JSG
+3536. JSN
+3537. JTB
+3538. JTF
+3539. JTH
+3540. JTK
+3541. JUT
+3542. JVE
+3543. JVW
+3544. JYR
+3545. KAB
+3546. KAY
+3547. KAZ
+3548. KBD
+3549. KBN
+3550. KBX
+3551. KER
+3552. KFE
+3553. KGF
+3554. KGN
+3555. KGS
+3556. KHI
+3557. KHS
+3558. KJD
+3559. KJE
+3560. KMW
+3561. KMZ
+3562. KNW
+3563. KOC
+3564. KSF
+3565. KSH
+3566. KTY
+3567. KUG
+3568. KUR
+3569. KZN
+3570. LAI
+3571. LAS
+3572. LAZ
+3573. LBD
+3574. LBF
+3575. LBO
+3576. LCV
+3577. LDM
+3578. LFG
+3579. LGA
+3580. LGC
+3581. LHE
+3582. LHK
+3583. LHM
+3584. LHX
+3585. LIZ
+3586. LJM
+3587. LKH
+3588. LLI
+3589. LLK
+3590. LLN
+3591. LLP
+3592. LLT
+3593. LLX
+3594. LLY
+3595. LMD
+3596. LNQ
+3597. LRK
+3598. LSL
+3599. LSO
+3600. LSV
+3601. LUA
+3602. LUG
+3603. LVU
+3604. LVW
+3605. LXC
+3606. LXE
+3607. LXM
+3608. LXW
+3609. LYA
+3610. LYB
+3611. LZF
+3612. MAG
+3613. MBG
+3614. MBT
+3615. MBU
+3616. MCJ
+3617. MDK
+3618. MEG
+3619. MEV
+3620. MFG
+3621. MGD
+3622. MGF
+3623. MGP
+3624. MGV
+3625. MGW
+3626. MHF
+3627. MHH
+3628. MHK
+3629. MHO
+3630. MHQ
+3631. MHY
+3632. MIN
+3633. MIP
+3634. MJF
+3635. MJJ
+3636. MKB
+3637. MKT
+3638. MLM
+3639. MLR
+3640. MMF
+3641. MMH
+3642. MMI
+3643. MOD
+3644. MOK
+3645. MOM
+3646. MOO
+3647. MPK
+3648. MRY
+3649. MSU
+3650. MTU
+3651. MUC
+3652. MUG
+3653. MUH
+3654. MUK
+3655. MUL
+3656. MUT
+3657. MVE
+3658. MVJ
+3659. MWH
+3660. MWL
+3661. MXM
+3662. MYJ
+3663. MYX
+3664. MZA
+3665. MZH
+3666. MZN
+3667. MZY
+3668. NAG
+3669. NAO
+3670. NCT
+3671. NDG
+3672. NDY
+3673. NEJ
+3674. NFE
+3675. NFX
+3676. NHD
+3677. NHE
+3678. NHV
+3679. NIH
+3680. NIM
+3681. NJJ
+3682. NJT
+3683. NJX
+3684. NMJ
+3685. NPG
+3686. NQN
+3687. NSN
+3688. NUA
+3689. NUB
+3690. NUK
+3691. NUR
+3692. NUS
+3693. NWB
+3694. NWK
+3695. NWX
+3696. NXC
+3697. NXU
+3698. OAS
+3699. OAZ
+3700. OCL
+3701. OES
+3702. OEW
+3703. OFK
+3704. OFL
+3705. OJT
+3706. OMB
+3707. OMD
+3708. OMT
+3709. ONI
+3710. ONS
+3711. OOK
+3712. OPM
+3713. OTF
+3714. OTK
+3715. OUA
+3716. OVD
+3717. OWE
+3718. OWT
+3719. OZK
+3720. OZN
+3721. OZT
+3722. PAF
+3723. PAQ
+3724. PCP
+3725. PDU
+3726. PEO
+3727. PGC
+3728. PGG
+3729. PGJ
+3730. PGQ
+3731. PGR
+3732. PHP
+3733. PIZ
+3734. PJF
+3735. PJI
+3736. PJJ
+3737. PJV
+3738. PJZ
+3739. PLS
+3740. POM
+3741. POS
+3742. PPU
+3743. PRS
+3744. PRU
+3745. PRW
+3746. PSJ
+3747. PSK
+3748. PSU
+3749. PTG
+3750. PTJ
+3751. PTW
+3752. PUF
+3753. PUN
+3754. PVJ
+3755. PVN
+3756. PVR
+3757. PVS
+3758. PWR
+3759. PXG
+3760. QBA
+3761. QFF
+3762. QFX
+3763. QFY
+3764. QHD
+3765. QID
+3766. QJE
+3767. QLK
+3768. QNR
+3769. QZR
+3770. RAO
+3771. RBF
+3772. RBI
+3773. RDA
+3774. RDJ
+3775. REE
+3776. REM
+3777. RGE
+3778. RGK
+3779. RHK
+3780. RHT
+3781. RIE
+3782. RIH
+3783. RII
+3784. RIO
+3785. RIX
+3786. RJE
+3787. RJR
+3788. RKJ
+3789. RKK
+3790. RKS
+3791. RLC
+3792. RLO
+3793. RMB
+3794. ROW
+3795. RPN
+3796. RPP
+3797. RQJ
+3798. RQT
+3799. RRB
+3800. RSW
+3801. RTD
+3802. RTI
+3803. RTY
+3804. RTZ
+3805. RUK
+3806. RUT
+3807. RVQ
+3808. RXC
+3809. RYW
+3810. SAR
+3811. SBE
+3812. SBW
+3813. SDE
+3814. SFW
+3815. SGE
+3816. SGL
+3817. SGO
+3818. SGQ
+3819. SIN
+3820. SIQ
+3821. SIU
+3822. SIX
+3823. SJD
+3824. SJG
+3825. SJI
+3826. SJK
+3827. SKJ
+3828. SLT
+3829. SMB
+3830. SMP
+3831. SMU
+3832. SNR
+3833. SNZ
+3834. SQM
+3835. SQU
+3836. SQY
+3837. SRE
+3838. STM
+3839. SUQ
+3840. SUZ
+3841. SVB
+3842. SXD
+3843. SXF
+3844. SXZ
+3845. SYD
+3846. SYH
+3847. SYM
+3848. SYP
+3849. SYU
+3850. SYW
+3851. SZF
+3852. TBQ
+3853. TCJ
+3854. TCQ
+3855. TEC
+3856. TEK
+3857. TEW
+3858. TGG
+3859. TGV
+3860. TIG
+3861. TIX
+3862. TJB
+3863. TJJ
+3864. TKK
+3865. TKU
+3866. TLI
+3867. TMJ
+3868. TMN
+3869. TNZ
+3870. TOA
+3871. TOG
+3872. TPJ
+3873. TRE
+3874. TTG
+3875. TTK
+3876. TTN
+3877. TTQ
+3878. TTV
+3879. TTX
+3880. TUG
+3881. TVE
+3882. TVP
+3883. TVQ
+3884. TVV
+3885. TWT
+3886. TXG
+3887. TXH
+3888. TYJ
+3889. TYT
+3890. TZS
+3891. UBE
+3892. UBS
+3893. UBT
+3894. UCB
+3895. UFX
+3896. UGB
+3897. UGS
+3898. UHC
+3899. UIT
+3900. UJS
+3901. ULC
+3902. ULH
+3903. ULR
+3904. UMZ
+3905. UNI
+3906. UNQ
+3907. URI
+3908. USR
+3909. UTH
+3910. UTP
+3911. UWD
+3912. VAR
+3913. VCY
+3914. VDC
+3915. VET
+3916. VFS
+3917. VGG
+3918. VGI
+3919. VGO
+3920. VGT
+3921. VGX
+3922. VHC
+3923. VHS
+3924. VIL
+3925. VIO
+3926. VJH
+3927. VJI
+3928. VJS
+3929. VKA
+3930. VKO
+3931. VLC
+3932. VLW
+3933. VLY
+3934. VMO
+3935. VMT
+3936. VNX
+3937. VPE
+3938. VSL
+3939. VTB
+3940. VTO
+3941. VVB
+3942. VVD
+3943. VVT
+3944. VXM
+3945. VYR
+3946. VYU
+3947. WCD
+3948. WDE
+3949. WEJ
+3950. WET
+3951. WEY
+3952. WHG
+3953. WJM
+3954. WJT
+3955. WLL
+3956. WLM
+3957. WLN
+3958. WMN
+3959. WMT
+3960. WMU
+3961. WNE
+3962. WNI
+3963. WOF
+3964. WPH
+3965. WSH
+3966. WUP
+3967. WVU
+3968. WVZ
+3969. WWA
+3970. WWF
+3971. WWP
+3972. WXX
+3973. WZA
+3974. XAE
+3975. XAI
+3976. XCA
+3977. XCH
+3978. XEJ
+3979. XFL
+3980. XGN
+3981. XJE
+3982. XKY
+3983. XLE
+3984. XLF
+3985. XLJ
+3986. XLS
+3987. XMI
+3988. XSK
+3989. XTX
+3990. XUM
+3991. ZOM
