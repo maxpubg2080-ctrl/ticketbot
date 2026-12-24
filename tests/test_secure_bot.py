@@ -195,6 +195,141 @@ class SecureSessionTests(unittest.TestCase):
         self.assertEqual(DEFAULT_ACCESS_CODE, "2008")
         self.assertEqual(DEFAULT_ACCESS_HOURS, 2.0)
 
+    def test_real_procfile_is_deployable(self):
+        # Render only reads a file named exactly "Procfile"; "Procfile.txt" is
+        # ignored, so the start command must also exist in the real one.
+        path = Path(pdfapp.BASE_DIR) / "Procfile"
+        self.assertTrue(path.is_file(), "Procfile (kengaytmasiz) topilmadi")
+        processes = dict(
+            line.split(":", 1)
+            for line in path.read_text().splitlines()
+            if ":" in line
+        )
+        self.assertEqual(processes.get("web", "").strip(), "python secure_bot.py")
+        self.assertEqual(processes.get("worker", "").strip(), "python secure_bot.py")
+
+
+class DeploymentFilesTests(unittest.TestCase):
+    def test_container_and_systemd_use_same_entrypoint(self):
+        base = Path(pdfapp.BASE_DIR)
+        dockerfile = (base / "Dockerfile").read_text()
+        self.assertIn('CMD ["python", "secure_bot.py"]', dockerfile)
+        self.assertTrue((base / ".dockerignore").is_file())
+
+        service = (base / "deploy" / "ticketbot.service").read_text()
+        self.assertIn("secure_bot.py", service)
+        self.assertIn("Restart=always", service)
+
+        self.assertTrue((base / "DEPLOY.md").is_file())
+        self.assertTrue((base / "deploy" / "fly.toml").is_file())
+
+    def test_python_version_is_pinned_to_a_version_with_wheels(self):
+        # Render's default Python 3.14 has no pydantic-core wheel, so the build
+        # fails with "metadata-generation-failed". Keep 3.11/3.12 pinned here and
+        # keep the Docker image on the same minor version.
+        base = Path(pdfapp.BASE_DIR)
+        version = (base / ".python-version").read_text().strip()
+        self.assertRegex(version, r"^3\.(11|12)(\.\d+)?$")
+        dockerfile = (base / "Dockerfile").read_text()
+        self.assertIn(f"FROM python:{version.split('.')[0]}.{version.split('.')[1]}-", dockerfile)
+
+
+class FakeBot:
+    def __init__(self, failures=0, error=None, username="ticketbot"):
+        import aiogram.exceptions as errors
+
+        self.failures = failures
+        self.error = error or errors.TelegramNetworkError(
+            method=None, message="Cannot connect to host api.telegram.org"
+        )
+        self.username = username
+        self.calls = []
+
+    async def delete_webhook(self, drop_pending_updates=False):
+        self.calls.append("delete_webhook")
+        if self.failures > 0:
+            self.failures -= 1
+            raise self.error
+        return True
+
+    async def get_me(self):
+        self.calls.append("get_me")
+        return SimpleNamespace(id=123456789, username=self.username)
+
+
+class StartupTests(unittest.TestCase):
+    def run_with_fast_backoff(self, awaitable):
+        delays = []
+
+        async def fake_sleep(delay):
+            delays.append(delay)
+
+        with patch.object(secure_bot.asyncio, "sleep", fake_sleep):
+            result = run_async(awaitable)
+        return result, delays
+
+    def test_startup_retries_transient_network_errors_instead_of_crashing(self):
+        bot = FakeBot(failures=2)
+        _, delays = self.run_with_fast_backoff(secure_bot.connect_telegram(bot))
+        self.assertEqual(bot.calls[-1], "get_me")
+        self.assertEqual(bot.calls.count("delete_webhook"), 3)
+        self.assertEqual(delays, [5, 10])
+
+    def test_startup_waits_with_backoff_until_telegram_answers(self):
+        bot = FakeBot(failures=5)
+        _, delays = self.run_with_fast_backoff(
+            secure_bot.connect_telegram(bot, max_delay=60)
+        )
+        self.assertEqual(delays, [5, 10, 20, 40, 60])
+
+    def test_revoked_token_stops_startup_with_clear_error(self):
+        import aiogram.exceptions as errors
+
+        bot = FakeBot(
+            failures=99,
+            error=errors.TelegramUnauthorizedError(
+                method=None, message="Unauthorized"
+            ),
+        )
+        with self.assertRaises(errors.TelegramUnauthorizedError):
+            run_async(secure_bot.connect_telegram(bot))
+
+    def test_malformed_token_is_rejected_early(self):
+        self.assertFalse(secure_bot.BOT_TOKEN.endswith(" "))
+        self.assertIn(":", secure_bot.BOT_TOKEN)
+
+
+class BotTokenTests(unittest.TestCase):
+    """Render'da ':' o'rniga '-' tushib qolgan token haqiqiy holat edi."""
+
+    SECRET = "AAFxKr4BjzFEZu5Y4-Y2Beifh9gMnJ-og7Q"
+
+    def setUp(self):
+        import bot_config
+
+        self.cfg = bot_config
+
+    def test_dash_instead_of_colon_is_repaired(self):
+        fixed = self.cfg.normalize_bot_token(f"8811288035-{self.SECRET}")
+        self.assertEqual(fixed, f"8811288035:{self.SECRET}")
+        self.assertTrue(self.cfg.is_valid_bot_token(fixed))
+
+    def test_quotes_and_spaces_are_stripped(self):
+        fixed = self.cfg.normalize_bot_token(f'  "8811288035:{self.SECRET}"\r\n')
+        self.assertEqual(fixed, f"8811288035:{self.SECRET}")
+
+    def test_garbage_token_is_rejected_with_clear_message(self):
+        with patch.dict(os.environ, {"BOT_TOKEN": "not-a-token"}, clear=False):
+            with self.assertRaises(RuntimeError) as ctx:
+                self.cfg.load_bot_token()
+        self.assertIn("noto'g'ri formatda", str(ctx.exception))
+
+    def test_missing_token_is_rejected_with_clear_message(self):
+        with patch.dict(os.environ, {"BOT_TOKEN": ""}, clear=False):
+            with self.assertRaises(RuntimeError) as ctx:
+                self.cfg.load_bot_token()
+        self.assertIn("topilmadi", str(ctx.exception))
+
 
 class PdfLogoIntegrationTests(unittest.TestCase):
     def make_data(self, airline, flight_code):
