@@ -34,6 +34,35 @@ Variantlar:
 - **Arzon va barqaror:** oddiy **VPS** (~$3–5/oy) + `systemd` (4-bo‘lim).
 - **Vaqtinchalik:** uy kompyuteri yoki Android (Termux) — qurilma yoniq turganda ishlaydi.
 
+## 0.1 Render Starter'ga o'tish (eng tez yo'l)
+
+Bepul limit tugaganda eng kam mehnat talab qiladigan yechim — mavjud serviceni
+**Starter ($7/oy)** rejasiga o'tkazish. Kod o'zgarmaydi, faqat plan va sozlamalar.
+
+1. **Billingni ulash:** Render → **Account Settings → Billing → Add Payment Method**.
+2. **Planni almashtirish:** servis sahifasi → **Settings → Instance Type** →
+   **Starter ($7/oy)** → **Save**. (Starter: doim ishlaydi, uxlamaydi, SSH bor.)
+3. **Start Command:** Settings → **Start Command** = `python secure_bot.py`
+   (standart `gunicorn your_application.wsgi` **ishlamaydi**).
+4. **Build Command:** `pip install -r requirements.txt`.
+5. **Health Check Path:** `/healthz` (ixtiyoriy, lekin tavsiya etiladi).
+6. **Environment:** `BOT_TOKEN` (`123456789:AA...` — `:` bilan!), `ACCESS_CODE=2008`,
+   `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`. Kalit nomlarida bo'sh joy bo'lmasin.
+7. **Manual Deploy → Clear build cache & deploy**.
+8. **Logs** da quyidagilar chiqishi kerak:
+
+   ```text
+   HEALTH SERVER: 0.0.0.0:10000 tinglanmoqda
+   TELEGRAM: @botusername (id=123456789) ga ulandi
+   SECURE BOT IS RUNNING
+   ACCESS CODE: 2008
+   ACCESS HOURS: 2.0
+   SESSION STORE: Upstash persistent sessions enabled
+   ```
+
+> Starter — **har bir service uchun** $7/oy. Ishlatilmayotgan eski servislarni
+> **Suspend** qilsangiz hisob kamayadi.
+
 ## 1. Har qanday variantda kerak bo'ladigan environment
 
 | Kalit | Qiymat |
