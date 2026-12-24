@@ -16,15 +16,23 @@ Variantlar:
 | Variant | Narx | Doimiylik | Kimga |
 | --- | --- | --- | --- |
 | Render **Starter** | ~$7/oy | ✅ doim | Eng oson: hozirgi sozlama qoladi, faqat plan almashtiriladi |
-| **Koyeb** free | $0 | ⚠️ 1 soat trafiksiz uxlaydi (ping bilan uyg'oq tutiladi) | Bitta kichik web service yetarli bo'lsa |
+| **Koyeb** | ❌ yangi hisobga bepul emas (Pro $29/oy) | — | 2026-02 dan Mistral AI tarkibida, Starter tarifi yopilgan |
 | **Fly.io** | ~$2–3/oy | ✅ | Docker bilan, tez |
-| **Oracle Cloud Always Free** | $0 (karta talab qilinadi) | ✅ | Uzoq muddatga tekin VPS |
+| **Oracle Cloud Always Free** | $0 (karta bilan tasdiqlash) | ✅ | Uzoq muddatga tekin ARM VPS, 4 CPU / 24 GB RAM |
+| **Uy kompyuteri / Android (Termux)** | $0 | ⚠️ qurilma yoniq tursa | Sinov va vaqtinchalik yechim |
 | **VPS** (Hetzner, Timeweb, Beget va h.k.) | ~$3–5/oy | ✅ | To'liq nazorat, `systemd` bilan |
-| Uy kompyuteri / eski noutbuk / Android (Termux) | $0 | ⚠️ kompyuter yoniq tursa | Sinov uchun |
 
 > Render'da bepul limitni **qaytarib bo'lmaydi**: u keyingi oy boshida yangilanadi.
 > Agar bir nechta eski service kerak bo'lmasa, ularni **Suspend/Delete** qilsangiz
 > qolgan soatlar boshqalarga yetadi.
+
+### Qisqa maslahat
+
+- **Eng tez (5 daqiqa):** Render → plan **Starter ($7/oy)** → hozirgi sozlama bilan qayta deploy.
+- **Bepul, 24/7:** **Oracle Cloud Always Free** ARM VM + `deploy/ticketbot.service`
+  (karta bilan tasdiqlash kerak, 20–40 daqiqa sozlash).
+- **Arzon va barqaror:** oddiy **VPS** (~$3–5/oy) + `systemd` (4-bo‘lim).
+- **Vaqtinchalik:** uy kompyuteri yoki Android (Termux) — qurilma yoniq turganda ishlaydi.
 
 ## 1. Har qanday variantda kerak bo'ladigan environment
 
@@ -41,30 +49,14 @@ Kalit nomlarida **bo'sh joy bo'lmasin**. Tokenni GitHub'ga yoki chatga yubormang
 
 ---
 
-## 2. Koyeb (bepul, Docker)
+## 2. Koyeb — endi bepul emas
 
-Koyeb — Render'ga o'xshash hosting. Har bir organization'ga **1 ta bepul web
-service** beradi: 512 MB RAM, 0.1 vCPU, 2 GB SSD (Frankfurt yoki Washington, D.C.).
-Ro'yxatdan o'tishda karta so'rashi mumkin.
+Koyeb 2026-yil fevral oyida **Mistral AI** tarkibiga o‘tdi. O‘shandan beri
+**yangi hisoblar uchun bepul (Starter) tarif yopilgan** — kirish uchun **Pro
+$29/oy** talab qilinadi, eski bepul organizatsiyalar o‘z rejasida qolaveradi.
+Shu sababli yangi bot uchun Koyeb tavsiya etilmaydi.
 
-1. <https://app.koyeb.com> → **Create Service** → **GitHub** → repo'ni tanlang.
-2. Builder: **Dockerfile** (repo ildizidagi `Dockerfile` avtomatik topiladi).
-3. Instance: **Free**.
-4. **Environment variables**: yuqoridagi jadvalni to'ldiring (`PORT` ni qo'lda
-   kiritmang — Koyeb o'zi beradi).
-5. Port: `10000`, Health check path: `/healthz`.
-6. **Deploy**.
-
-⚠️ **Muhim:** Koyeb'ning bepul instance'i **1 soat davomida trafik bo'lmasa
-uxlaydi** (Render'da 15 daqiqa). Bot uxlab qolmasligi uchun
-<https://cron-job.org> da bepul monitor yarating:
-
-- URL: `https://<ilova>.koyeb.app/healthz`
-- Interval: har **10 daqiqa**
-- Method: GET
-
-Shu ping botni doim uyg'oq tutadi. (Koyeb free instance'ni Worker sifatida
-ishlatish taqiqlangan — bizda web service bor, shuning uchun ruxsat etilgan.)
+Manba: <https://www.koyeb.com/blog/koyeb-is-joining-mistral-ai-to-build-the-future-of-ai-infrastructure>
 
 ## 3. Fly.io (Docker)
 
