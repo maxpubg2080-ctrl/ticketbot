@@ -274,6 +274,38 @@ class StartupTests(unittest.TestCase):
         self.assertIn(":", secure_bot.BOT_TOKEN)
 
 
+class BotTokenTests(unittest.TestCase):
+    """Render'da ':' o'rniga '-' tushib qolgan token haqiqiy holat edi."""
+
+    SECRET = "AAFxKr4BjzFEZu5Y4-Y2Beifh9gMnJ-og7Q"
+
+    def setUp(self):
+        import bot_config
+
+        self.cfg = bot_config
+
+    def test_dash_instead_of_colon_is_repaired(self):
+        fixed = self.cfg.normalize_bot_token(f"8811288035-{self.SECRET}")
+        self.assertEqual(fixed, f"8811288035:{self.SECRET}")
+        self.assertTrue(self.cfg.is_valid_bot_token(fixed))
+
+    def test_quotes_and_spaces_are_stripped(self):
+        fixed = self.cfg.normalize_bot_token(f'  "8811288035:{self.SECRET}"\r\n')
+        self.assertEqual(fixed, f"8811288035:{self.SECRET}")
+
+    def test_garbage_token_is_rejected_with_clear_message(self):
+        with patch.dict(os.environ, {"BOT_TOKEN": "not-a-token"}, clear=False):
+            with self.assertRaises(RuntimeError) as ctx:
+                self.cfg.load_bot_token()
+        self.assertIn("noto'g'ri formatda", str(ctx.exception))
+
+    def test_missing_token_is_rejected_with_clear_message(self):
+        with patch.dict(os.environ, {"BOT_TOKEN": ""}, clear=False):
+            with self.assertRaises(RuntimeError) as ctx:
+                self.cfg.load_bot_token()
+        self.assertIn("topilmadi", str(ctx.exception))
+
+
 class PdfLogoIntegrationTests(unittest.TestCase):
     def make_data(self, airline, flight_code):
         return pdfapp.build_data(

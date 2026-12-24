@@ -1,10 +1,17 @@
 # Render’da 2 soatlik uzilmaydigan sessiya
 
-## Start Command
+## Render’dagi sozlamalar (aniq qiymatlar)
 
-```bash
-python secure_bot.py
-```
+| Maydon | Qiymat |
+| --- | --- |
+| **Language** | Python 3 |
+| **Build Command** | `pip install -r requirements.txt` |
+| **Start Command** | `python secure_bot.py` |
+| **Health Check Path** | `/healthz` (ixtiyoriy) |
+| **Instance Type** | Free (spin-down haqida pastda) |
+
+> ⚠️ Standart `gunicorn your_application.wsgi` **ishlamaydi** — bu loyiha WSGI app emas,
+> u Telegram’dan long polling qiladi. Start Command albatta `python secure_bot.py` bo‘lsin.
 
 ## Environment Variables
 
@@ -17,6 +24,17 @@ python secure_bot.py
 | `UPSTASH_REDIS_REST_TOKEN` | Upstash standard REST token |
 
 `UPSTASH_REDIS_REST_URL` va `UPSTASH_REDIS_REST_TOKEN` ikkalasi birga ko‘rsatilishi kerak. Tokenni GitHub’ga yoki chatga yubormang.
+
+### Kiritishda ko‘p uchraydigan xatolar
+
+- Kalit nomida **bo‘sh joy** bo‘lmasin: `UPSTASH_REDIS_REST_URL` (pastki chiziq), `UPSTASH_REDIS REST_URL` emas —
+  aks holda Render “Environment variable keys must consist of alphabetic characters…” deb rad etadi
+  va bot Upstash’siz (memory-only) ishlaydi.
+- `BOT_TOKEN` ichida **`:`** bo‘lishi shart: `8811288035:AAFx...`. Faqat `-` bilan yozilgan token
+  (`8811288035-AAFx...`) Telegram tomonidan rad etiladi. Kod bunday tokenni avtomatik tuzatishga
+  urinadi va logga `WARNING: BOT_TOKEN ichida ':' o‘rniga '-' …` yozadi, lekin qiymatni baribir to‘g‘rilang.
+- Qiymatni qo‘shtirnoq ichida yoki oxirida bo‘sh joy bilan qo‘ymang.
+- Token bir marta oshkor bo‘lsa (skrinshot, chat), BotFather → `/mybots` → **API Token** → **Revoke** qiling.
 
 ## Nima uchun Upstash kerak?
 
@@ -59,13 +77,14 @@ Agar Logs’da `SESSION STORE: memory only (restarts clear sessions)` chiqsa, Up
 
 ## Bot ishlamay qolsa (troubleshooting)
 
-Avval serverda tekshiruv skriptini ishlating:
+Tekshiruv skriptini **o‘z kompyuteringizda** (yoki SSH bor serverda) ishlating — Render Free’da Shell yo‘q:
 
 ```bash
+BOT_TOKEN='...' ACCESS_CODE=2008 UPSTASH_REDIS_REST_URL='...' UPSTASH_REDIS_REST_TOKEN='...' \
 python scripts/diagnose.py
 ```
 
-Skript token, fayllar, Upstash, webhook va Telegram aloqasini tekshiradi va aniq sababni ko‘rsatadi (token hech qachon to‘liq chop etilmaydi).
+Skript token, fayllar, Upstash, webhook va Telegram aloqasini tekshiradi va aniq sababni ko‘rsatadi (token hech qachon to‘liq chop etilmaydi). Windows’da `set BOT_TOKEN=...` bilan bir xil ishlaydi.
 
 ### Eng ko‘p uchraydigan sabablar
 

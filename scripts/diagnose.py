@@ -43,22 +43,27 @@ def human_size(size: int) -> str:
 
 
 def check_env() -> str:
+    from bot_config import is_valid_bot_token, normalize_bot_token
+
     print("\n== Environment ==")
-    token = os.environ.get("BOT_TOKEN", "").strip()
+    raw = os.environ.get("BOT_TOKEN", "")
+    token = normalize_bot_token(raw)
     if not token:
         line(FAIL, "BOT_TOKEN", "umuman yo'q (Render -> Environment)")
         problems.append("BOT_TOKEN yo'q")
         return ""
 
-    bot_id, sep, secret = token.partition(":")
-    masked = f"{bot_id}:{'*' * 6}...{secret[-4:]}" if sep else "<noto'g'ri>"
-    if not (bot_id.isdigit() and sep and len(secret) >= 30):
-        line(FAIL, "BOT_TOKEN", f"{masked} — format noto'g'ri (123456789:AA... bo'lishi kerak)")
-        problems.append("BOT_TOKEN formati noto'g'ri")
+    bot_id, _, secret = token.partition(":")
+    masked = f"{bot_id}:{'*' * 6}...{secret[-4:]}"
+    if not is_valid_bot_token(token):
+        line(FAIL, "BOT_TOKEN", f"{masked} — format noto'g'ri (123456789:AA... bo'lishi kerak, ':' bilan)")
+        problems.append("BOT_TOKEN formati noto'g'ri (': ' yo'q yoki uzunligi xato)")
         return ""
-    if token != os.environ.get("BOT_TOKEN", ""):
-        warnings.append("BOT_TOKEN atrofida bo'sh joy bor (tozalandi)")
-    line(OK, "BOT_TOKEN", masked)
+    if token != raw:
+        line(WARN, "BOT_TOKEN", f"{masked} — qiymat tozalandi/tuzatildi (nusxalashda xato)")
+        warnings.append("BOT_TOKEN ni Render'da ham to'g'rilang (atrofidagi bo'sh joy / ':' )")
+    else:
+        line(OK, "BOT_TOKEN", masked)
 
     code = os.environ.get("ACCESS_CODE", "2008").strip()
     line(OK, "ACCESS_CODE", "o'rnatilgan" if os.environ.get("ACCESS_CODE") else "standart (2008)")
@@ -72,6 +77,16 @@ def check_env() -> str:
     except ValueError:
         line(FAIL, "ACCESS_HOURS", f"{hours!r} — raqam emas, standart 2 ishlatiladi")
         problems.append("ACCESS_HOURS raqam emas")
+
+    # Render rejects keys containing spaces, but a typo can also silently leave
+    # the app without Upstash. Always show the keys that were actually found.
+    expected = {"BOT_TOKEN", "ACCESS_CODE", "ACCESS_HOURS",
+                "UPSTASH_REDIS_REST_URL", "UPSTASH_REDIS_REST_TOKEN"}
+    for key in sorted(os.environ):
+        upper = key.upper()
+        if ("UPSTASH" in upper or "BOT_TOKEN" in upper or "ACCESS" in upper) and key not in expected:
+            line(WARN, f"Ortiqcha kalit: {key!r}", "nomi xato yozilgan bo'lishi mumkin")
+            warnings.append(f"Env kalit nomi xato: {key!r}")
 
     up_url = os.environ.get("UPSTASH_REDIS_REST_URL", "").strip()
     up_token = os.environ.get("UPSTASH_REDIS_REST_TOKEN", "").strip()

@@ -19,14 +19,13 @@ from PIL import Image, ImageChops
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from airline_logos import find_airline_logo
+from bot_config import load_bot_token
 
 
 BASE_DIR = Path(__file__).resolve().parent
 TEMPLATE = BASE_DIR / "template.pdf"
 
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "").strip()
-if not BOT_TOKEN:
-    raise RuntimeError("BOT_TOKEN Environment Variable topilmadi.")
+BOT_TOKEN = load_bot_token()
 
 # ---------- Web health check / Render ----------
 class HealthCheckHandler(http.server.BaseHTTPRequestHandler):

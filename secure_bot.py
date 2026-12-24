@@ -14,23 +14,12 @@ from aiogram.exceptions import (
 )
 from aiogram.types import FSInputFile
 
+from bot_config import load_bot_token
+
 # Reuse the existing PDF/data functions from main.py.
 import main as pdfapp
 
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "").strip()
-if not BOT_TOKEN:
-    raise RuntimeError(
-        "BOT_TOKEN Environment Variable topilmadi. "
-        "Render -> Environment bo'limida BOT_TOKEN qo'shing."
-    )
-
-# A malformed token used to fail deep inside aiogram with an unclear traceback.
-_TOKEN_ID, _TOKEN_SEP, _TOKEN_SECRET = BOT_TOKEN.partition(":")
-if not (_TOKEN_ID.isdigit() and _TOKEN_SEP and len(_TOKEN_SECRET) >= 30):
-    raise RuntimeError(
-        "BOT_TOKEN noto'g'ri formatda. U 123456789:AA... ko'rinishida bo'lishi kerak "
-        "(atrofida bo'sh joy, qo'shtirnoq yoki yangi qator bo'lmasin)."
-    )
+BOT_TOKEN = load_bot_token()
 
 ACCESS_CODE = os.environ.get("ACCESS_CODE", "2008").strip()
 
