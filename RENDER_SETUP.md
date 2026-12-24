@@ -56,3 +56,31 @@ Agar Logs’da `SESSION STORE: memory only (restarts clear sessions)` chiqsa, Up
 
 - Bir `BOT_TOKEN` bilan faqat bitta bot instance ishlasin. Logs’da `TelegramConflictError` ko‘rinsa, eski Render service/worker/preview yoki lokal botni to‘xtating.
 - Free Web Service uxlashi yoki Render tomonidan qayta ishga tushirilishi mumkin: <https://render.com/docs/free>. Upstash sessiyani saqlaydi, ammo botning o‘zi doim online bo‘lishi uchun ishonchli always-on hosting kerak.
+
+## Bot ishlamay qolsa (troubleshooting)
+
+Avval serverda tekshiruv skriptini ishlating:
+
+```bash
+python scripts/diagnose.py
+```
+
+Skript token, fayllar, Upstash, webhook va Telegram aloqasini tekshiradi va aniq sababni ko‘rsatadi (token hech qachon to‘liq chop etilmaydi).
+
+### Eng ko‘p uchraydigan sabablar
+
+| Log / belgi | Sabab | Yechim |
+| --- | --- | --- |
+| `FATAL: BOT_TOKEN Telegram tomonidan rad etildi` | Token bekor qilingan yoki noto‘g‘ri | BotFather → `/mybots` → API Token → yangi tokenni Render → Environment → `BOT_TOKEN` ga yozing |
+| `TelegramConflictError` | Bir token bilan **ikkita** instance polling qilmoqda (eski deploy, lokal bot, ikkinchi service) | Ortiqcha instance’ni to‘xtating; Render’da faqat bitta service qolsin |
+| Webhook o‘rnatilgan (`getWebhookInfo.url` bo‘sh emas) | Polling bilan webhook birga ishlamaydi | Bot ishga tushganda `delete_webhook` avtomatik bajariladi; qo‘lda: `https://api.telegram.org/bot<TOKEN>/deleteWebhook` |
+| Bot 15–20 daqiqadan keyin javob bermaydi | Render Free web service uxlab qolgan | <https://cron-job.org> kabi tashqi monitor bilan har 10 daqiqada `https://<service>.onrender.com/healthz` ni chaqiring (ichki keepalive uyg‘oq botni ushlab turadi, uxlaganini o‘zi uyg‘otolmaydi) |
+| Deploy “no open ports” bilan yiqiladi | `PORT` tinglanmagan | Repodagi `Procfile` (`web: python secure_bot.py`) ishlatiladi; Dashboard’dagi Start Command bo‘sh bo‘lsin yoki `python secure_bot.py` bo‘lsin |
+| `❌ Xatolik: ...` javobi | Ma’lumot formati noto‘g‘ri | `/start` dagi 11 qator namunasiga aynan amal qiling |
+| `🔐 Avval kodni kiriting` | 2 soatlik sessiya tugagan | `ACCESS_CODE` ni qayta kiriting |
+
+### Muhim eslatmalar
+
+- Render faqat **`Procfile`** (kengaytmasiz) faylini o‘qiydi; `Procfile.txt` e’tiborga olinmaydi. Ikkalasi ham repoda saqlanadi.
+- Bot ishga tushishda Telegram javob bermasa, endi jarayon yiqilmaydi: 5, 10, 20, 40, 60 soniya oraliq bilan qayta urinadi (`STARTUP: Telegram'ga ulanib bo'lmadi...`).
+- Muvaffaqiyatli ulanish logda `TELEGRAM: @botusername (id=...) ga ulandi` ko‘rinishida chiqadi.

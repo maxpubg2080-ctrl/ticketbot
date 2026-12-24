@@ -52,10 +52,27 @@ class HealthCheckHandler(http.server.BaseHTTPRequestHandler):
 
 
 def run_server():
-    port = int(os.environ.get("PORT", "10000"))
-    server = http.server.ThreadingHTTPServer(("0.0.0.0", port), HealthCheckHandler)
-    server.daemon_threads = True
-    server.serve_forever()
+    try:
+        port = int(os.environ.get("PORT", "10000"))
+    except ValueError:
+        port = 10000
+    while True:
+        try:
+            server = http.server.ThreadingHTTPServer(("0.0.0.0", port), HealthCheckHandler)
+        except OSError as exc:
+            # Render kills the deploy when the web port is not open. Keep trying
+            # instead of dying silently inside this thread.
+            print(
+                f"HEALTH SERVER: port {port} ochilmadi ({exc}). "
+                "5 soniyadan keyin qayta urinish...",
+                flush=True,
+            )
+            time.sleep(5)
+            continue
+        server.daemon_threads = True
+        if port:
+            print(f"HEALTH SERVER: 0.0.0.0:{port} tinglanmoqda", flush=True)
+        server.serve_forever()
 
 
 threading.Thread(target=run_server, daemon=True).start()
@@ -464,6 +481,7 @@ async def start(message: types.Message):
 
 @dp.message(F.text)
 async def handle_text(message: types.Message):
+    output = None
     try:
         lines = [x.strip() for x in message.text.splitlines() if x.strip()]
         data = build_data(lines)

@@ -1,12 +1,17 @@
 import asyncio
 import math
 import os
+import sys
 from datetime import datetime, timedelta, timezone
 
 import requests
 from aiogram import Bot, Dispatcher, F, types
 from aiogram.filters import CommandStart
-from aiogram.exceptions import TelegramConflictError
+from aiogram.exceptions import (
+    TelegramConflictError,
+    TelegramNetworkError,
+    TelegramUnauthorizedError,
+)
 from aiogram.types import FSInputFile
 
 # Reuse the existing PDF/data functions from main.py.
@@ -14,7 +19,18 @@ import main as pdfapp
 
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "").strip()
 if not BOT_TOKEN:
-    raise RuntimeError("BOT_TOKEN Environment Variable topilmadi.")
+    raise RuntimeError(
+        "BOT_TOKEN Environment Variable topilmadi. "
+        "Render -> Environment bo'limida BOT_TOKEN qo'shing."
+    )
+
+# A malformed token used to fail deep inside aiogram with an unclear traceback.
+_TOKEN_ID, _TOKEN_SEP, _TOKEN_SECRET = BOT_TOKEN.partition(":")
+if not (_TOKEN_ID.isdigit() and _TOKEN_SEP and len(_TOKEN_SECRET) >= 30):
+    raise RuntimeError(
+        "BOT_TOKEN noto'g'ri formatda. U 123456789:AA... ko'rinishida bo'lishi kerak "
+        "(atrofida bo'sh joy, qo'shtirnoq yoki yangi qator bo'lmasin)."
+    )
 
 ACCESS_CODE = os.environ.get("ACCESS_CODE", "2008").strip()
 
@@ -129,11 +145,25 @@ bot = Bot(BOT_TOKEN)
 dp = Dispatcher()
 
 
+async def session_active_async(user_id: int) -> bool:
+    """Check the session without blocking the event loop (Upstash is HTTP)."""
+    if not UPSTASH_URL:
+        return session_active(user_id)
+    return await asyncio.to_thread(session_active, user_id)
+
+
+async def open_session_async(user_id: int):
+    """Open a session without blocking the event loop (Upstash is HTTP)."""
+    if not UPSTASH_URL:
+        return open_session(user_id)
+    return await asyncio.to_thread(open_session, user_id)
+
+
 @dp.message(CommandStart())
 async def start(message: types.Message):
     user_id = message.from_user.id
 
-    if session_active(user_id):
+    if await session_active_async(user_id):
         await message.answer(
             "✅ Siz allaqachon tizimga kirgansiz.\n\n"
             "Endi 11 qator ma'lumot yuboring."
@@ -150,7 +180,7 @@ async def handle_text(message: types.Message):
 
     # The configured access code starts/restarts a fresh session.
     if text == ACCESS_CODE:
-        open_session(user_id)
+        await open_session_async(user_id)
         await message.answer(
             "✅ Muvaffaqiyatli kirdingiz!\n\n"
             f"Bot {ACCESS_HOURS:g} soat faol.\n"
@@ -159,7 +189,7 @@ async def handle_text(message: types.Message):
         )
         return
 
-    if not session_active(user_id):
+    if not await session_active_async(user_id):
         await message.answer(
             "🔐 Avval kodni kiriting."
         )
@@ -191,40 +221,113 @@ async def handle_text(message: types.Message):
                 pass
 
 
+async def connect_telegram(bot_instance: Bot, max_delay: int = 60) -> None:
+    """Wait until Telegram answers before starting long polling.
+
+    `run()` used to call `delete_webhook()` outside any try/except, so the very
+    first network/DNS hiccup at boot killed the whole process. On Render that
+    turns into a crash loop and the bot looks completely dead, even though the
+    token and the code are fine. Now the bot keeps retrying instead.
+    """
+    delay = 5
+    attempt = 0
+    while True:
+        attempt += 1
+        try:
+            await bot_instance.delete_webhook(drop_pending_updates=False)
+            me = await bot_instance.get_me()
+        except TelegramUnauthorizedError:
+            print(
+                "FATAL: BOT_TOKEN Telegram tomonidan rad etildi "
+                "(token bekor qilingan yoki noto'g'ri). "
+                "BotFather -> /mybots -> API Token orqali yangi token oling va "
+                "Render -> Environment -> BOT_TOKEN ni yangilang.",
+                flush=True,
+            )
+            raise
+        except asyncio.CancelledError:
+            raise
+        except Exception as exc:
+            print(
+                f"STARTUP: urinish #{attempt} — Telegram'ga ulanib bo'lmadi "
+                f"({type(exc).__name__}: {exc}). "
+                f"Qayta urinish {delay}s dan keyin...",
+                flush=True,
+            )
+            await asyncio.sleep(delay)
+            delay = min(delay * 2, max_delay)
+            continue
+
+        print(
+            f"TELEGRAM: @{getattr(me, 'username', '?')} "
+            f"(id={getattr(me, 'id', '?')}) ga ulandi",
+            flush=True,
+        )
+        return
+
+
 async def run():
-    await bot.delete_webhook(drop_pending_updates=False)
+    await connect_telegram(bot)
     asyncio.create_task(pdfapp.keepalive_loop())
 
+    delay = 5
     while True:
         try:
-            print("SECURE BOT IS RUNNING")
-            print("ACCESS CODE:", ACCESS_CODE)
-            print("ACCESS HOURS:", ACCESS_HOURS)
+            print("SECURE BOT IS RUNNING", flush=True)
+            print("ACCESS CODE:", ACCESS_CODE, flush=True)
+            print("ACCESS HOURS:", ACCESS_HOURS, flush=True)
             if UPSTASH_URL:
-                print("SESSION STORE: Upstash persistent sessions enabled")
+                print("SESSION STORE: Upstash persistent sessions enabled", flush=True)
             else:
-                print("SESSION STORE: memory only (restarts clear sessions)")
+                print("SESSION STORE: memory only (restarts clear sessions)", flush=True)
 
             await dp.start_polling(
                 bot,
                 allowed_updates=dp.resolve_used_update_types()
+            )
+            print("POLLING STOPPED (signal received)", flush=True)
+            break
+
+        except TelegramUnauthorizedError:
+            print(
+                "FATAL: BOT_TOKEN rad etildi. Polling to'xtatildi.",
+                flush=True,
             )
             break
 
         except TelegramConflictError:
             print(
                 "TelegramConflictError: another instance is using this bot token. "
-                "Stop the old bot instance."
+                f"Stop the old bot instance. Retry in {delay}s...",
+                flush=True,
             )
-            await asyncio.sleep(10)
+            await asyncio.sleep(delay)
+            delay = min(delay * 2, 60)
 
-        except asyncio.CancelledError:
+        except (asyncio.CancelledError, KeyboardInterrupt):
             raise
 
+        except TelegramNetworkError as exc:
+            print(
+                f"Polling network error: {type(exc).__name__}. "
+                f"Retry in {delay}s...",
+                flush=True,
+            )
+            await asyncio.sleep(delay)
+            delay = min(delay * 2, 60)
+
         except Exception as exc:
-            print("Polling error:", exc)
-            await asyncio.sleep(10)
+            print(f"Polling error: {type(exc).__name__}: {exc}. Retry in {delay}s...",
+                  flush=True)
+            await asyncio.sleep(delay)
+            delay = min(delay * 2, 60)
 
 
 if __name__ == "__main__":
-    asyncio.run(run())
+    try:
+        asyncio.run(run())
+    except KeyboardInterrupt:
+        pass
+    except Exception as exc:  # noqa: BLE001 - last resort, keep the log readable
+        print(f"FATAL STARTUP ERROR: {type(exc).__name__}: {exc}", flush=True)
+        sys.exit(1)

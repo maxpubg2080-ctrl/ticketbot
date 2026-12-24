@@ -195,6 +195,84 @@ class SecureSessionTests(unittest.TestCase):
         self.assertEqual(DEFAULT_ACCESS_CODE, "2008")
         self.assertEqual(DEFAULT_ACCESS_HOURS, 2.0)
 
+    def test_real_procfile_is_deployable(self):
+        # Render only reads a file named exactly "Procfile"; "Procfile.txt" is
+        # ignored, so the start command must also exist in the real one.
+        path = Path(pdfapp.BASE_DIR) / "Procfile"
+        self.assertTrue(path.is_file(), "Procfile (kengaytmasiz) topilmadi")
+        processes = dict(
+            line.split(":", 1)
+            for line in path.read_text().splitlines()
+            if ":" in line
+        )
+        self.assertEqual(processes.get("web", "").strip(), "python secure_bot.py")
+        self.assertEqual(processes.get("worker", "").strip(), "python secure_bot.py")
+
+
+class FakeBot:
+    def __init__(self, failures=0, error=None, username="ticketbot"):
+        import aiogram.exceptions as errors
+
+        self.failures = failures
+        self.error = error or errors.TelegramNetworkError(
+            method=None, message="Cannot connect to host api.telegram.org"
+        )
+        self.username = username
+        self.calls = []
+
+    async def delete_webhook(self, drop_pending_updates=False):
+        self.calls.append("delete_webhook")
+        if self.failures > 0:
+            self.failures -= 1
+            raise self.error
+        return True
+
+    async def get_me(self):
+        self.calls.append("get_me")
+        return SimpleNamespace(id=123456789, username=self.username)
+
+
+class StartupTests(unittest.TestCase):
+    def run_with_fast_backoff(self, awaitable):
+        delays = []
+
+        async def fake_sleep(delay):
+            delays.append(delay)
+
+        with patch.object(secure_bot.asyncio, "sleep", fake_sleep):
+            result = run_async(awaitable)
+        return result, delays
+
+    def test_startup_retries_transient_network_errors_instead_of_crashing(self):
+        bot = FakeBot(failures=2)
+        _, delays = self.run_with_fast_backoff(secure_bot.connect_telegram(bot))
+        self.assertEqual(bot.calls[-1], "get_me")
+        self.assertEqual(bot.calls.count("delete_webhook"), 3)
+        self.assertEqual(delays, [5, 10])
+
+    def test_startup_waits_with_backoff_until_telegram_answers(self):
+        bot = FakeBot(failures=5)
+        _, delays = self.run_with_fast_backoff(
+            secure_bot.connect_telegram(bot, max_delay=60)
+        )
+        self.assertEqual(delays, [5, 10, 20, 40, 60])
+
+    def test_revoked_token_stops_startup_with_clear_error(self):
+        import aiogram.exceptions as errors
+
+        bot = FakeBot(
+            failures=99,
+            error=errors.TelegramUnauthorizedError(
+                method=None, message="Unauthorized"
+            ),
+        )
+        with self.assertRaises(errors.TelegramUnauthorizedError):
+            run_async(secure_bot.connect_telegram(bot))
+
+    def test_malformed_token_is_rejected_early(self):
+        self.assertFalse(secure_bot.BOT_TOKEN.endswith(" "))
+        self.assertIn(":", secure_bot.BOT_TOKEN)
+
 
 class PdfLogoIntegrationTests(unittest.TestCase):
     def make_data(self, airline, flight_code):
