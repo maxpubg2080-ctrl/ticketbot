@@ -16,7 +16,7 @@ Variantlar:
 | Variant | Narx | Doimiylik | Kimga |
 | --- | --- | --- | --- |
 | Render **Starter** | ~$7/oy | ✅ doim | Eng oson: hozirgi sozlama qoladi, faqat plan almashtiriladi |
-| **Koyeb** free | $0 (limitli) | ✅ | Bitta kichik service yetarli bo'lsa |
+| **Koyeb** free | $0 | ⚠️ 1 soat trafiksiz uxlaydi (ping bilan uyg'oq tutiladi) | Bitta kichik web service yetarli bo'lsa |
 | **Fly.io** | ~$2–3/oy | ✅ | Docker bilan, tez |
 | **Oracle Cloud Always Free** | $0 (karta talab qilinadi) | ✅ | Uzoq muddatga tekin VPS |
 | **VPS** (Hetzner, Timeweb, Beget va h.k.) | ~$3–5/oy | ✅ | To'liq nazorat, `systemd` bilan |
@@ -43,13 +43,28 @@ Kalit nomlarida **bo'sh joy bo'lmasin**. Tokenni GitHub'ga yoki chatga yubormang
 
 ## 2. Koyeb (bepul, Docker)
 
+Koyeb — Render'ga o'xshash hosting. Har bir organization'ga **1 ta bepul web
+service** beradi: 512 MB RAM, 0.1 vCPU, 2 GB SSD (Frankfurt yoki Washington, D.C.).
+Ro'yxatdan o'tishda karta so'rashi mumkin.
+
 1. <https://app.koyeb.com> → **Create Service** → **GitHub** → repo'ni tanlang.
 2. Builder: **Dockerfile** (repo ildizidagi `Dockerfile` avtomatik topiladi).
-3. Instance: **Free / Nano**.
+3. Instance: **Free**.
 4. **Environment variables**: yuqoridagi jadvalni to'ldiring (`PORT` ni qo'lda
    kiritmang — Koyeb o'zi beradi).
 5. Port: `10000`, Health check path: `/healthz`.
 6. **Deploy**.
+
+⚠️ **Muhim:** Koyeb'ning bepul instance'i **1 soat davomida trafik bo'lmasa
+uxlaydi** (Render'da 15 daqiqa). Bot uxlab qolmasligi uchun
+<https://cron-job.org> da bepul monitor yarating:
+
+- URL: `https://<ilova>.koyeb.app/healthz`
+- Interval: har **10 daqiqa**
+- Method: GET
+
+Shu ping botni doim uyg'oq tutadi. (Koyeb free instance'ni Worker sifatida
+ishlatish taqiqlangan — bizda web service bor, shuning uchun ruxsat etilgan.)
 
 ## 3. Fly.io (Docker)
 
