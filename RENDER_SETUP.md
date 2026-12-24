@@ -1,5 +1,7 @@
 # Render’da 2 soatlik uzilmaydigan sessiya
 
+> 💡 Render’ning **bepul limiti tugasa** (`You have reached your free instance usage limit`) yoki boshqa hostingga ko‘chmoqchi bo‘lsangiz — [DEPLOY.md](DEPLOY.md) ga qarang (Koyeb, Fly.io, VPS + systemd, Termux).
+
 ## Render’dagi sozlamalar (aniq qiymatlar)
 
 | Maydon | Qiymat |

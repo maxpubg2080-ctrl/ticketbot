@@ -209,6 +209,21 @@ class SecureSessionTests(unittest.TestCase):
         self.assertEqual(processes.get("worker", "").strip(), "python secure_bot.py")
 
 
+class DeploymentFilesTests(unittest.TestCase):
+    def test_container_and_systemd_use_same_entrypoint(self):
+        base = Path(pdfapp.BASE_DIR)
+        dockerfile = (base / "Dockerfile").read_text()
+        self.assertIn('CMD ["python", "secure_bot.py"]', dockerfile)
+        self.assertTrue((base / ".dockerignore").is_file())
+
+        service = (base / "deploy" / "ticketbot.service").read_text()
+        self.assertIn("secure_bot.py", service)
+        self.assertIn("Restart=always", service)
+
+        self.assertTrue((base / "DEPLOY.md").is_file())
+        self.assertTrue((base / "deploy" / "fly.toml").is_file())
+
+
 class FakeBot:
     def __init__(self, failures=0, error=None, username="ticketbot"):
         import aiogram.exceptions as errors

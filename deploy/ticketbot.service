@@ -1,0 +1,20 @@
+[Unit]
+Description=Telegram ticket bot (secure_bot)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Loyiha joylashgan papka (o'zingizga moslang)
+WorkingDirectory=/opt/ticketbot
+# Maxfiy kalitlar shu faylda saqlanadi (gitga qo'shilmaydi!)
+EnvironmentFile=/opt/ticketbot/.env
+ExecStart=/opt/ticketbot/.venv/bin/python /opt/ticketbot/secure_bot.py
+Restart=always
+RestartSec=10
+# Loglar: journalctl -u ticketbot -f
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
