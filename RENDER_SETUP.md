@@ -10,6 +10,7 @@
 | **Build Command** | `pip install -r requirements.txt` |
 | **Start Command** | `python secure_bot.py` |
 | **Health Check Path** | `/healthz` (ixtiyoriy) |
+| **Python version** | `.python-version` fayli = `3.11.11` (yoki env: `PYTHON_VERSION=3.11.11`) |
 | **Instance Type** | Free (spin-down haqida pastda) |
 
 > ⚠️ Standart `gunicorn your_application.wsgi` **ishlamaydi** — bu loyiha WSGI app emas,
@@ -93,6 +94,7 @@ Skript token, fayllar, Upstash, webhook va Telegram aloqasini tekshiradi va aniq
 | Log / belgi | Sabab | Yechim |
 | --- | --- | --- |
 | `FATAL: BOT_TOKEN Telegram tomonidan rad etildi` | Token bekor qilingan yoki noto‘g‘ri | BotFather → `/mybots` → API Token → yangi tokenni Render → Environment → `BOT_TOKEN` ga yozing |
+| `error: metadata-generation-failed` + `pydantic-core` | Render standart Python 3.14 da `pydantic-core` uchun wheel yo‘q | `.python-version` = `3.11.11` (repoda bor) yoki `PYTHON_VERSION=3.11.11` env qo‘shib qayta deploy qiling |
 | `TelegramConflictError` | Bir token bilan **ikkita** instance polling qilmoqda (eski deploy, lokal bot, ikkinchi service) | Ortiqcha instance’ni to‘xtating; Render’da faqat bitta service qolsin |
 | Webhook o‘rnatilgan (`getWebhookInfo.url` bo‘sh emas) | Polling bilan webhook birga ishlamaydi | Bot ishga tushganda `delete_webhook` avtomatik bajariladi; qo‘lda: `https://api.telegram.org/bot<TOKEN>/deleteWebhook` |
 | Bot 15–20 daqiqadan keyin javob bermaydi | Render Free web service uxlab qolgan | <https://cron-job.org> kabi tashqi monitor bilan har 10 daqiqada `https://<service>.onrender.com/healthz` ni chaqiring (ichki keepalive uyg‘oq botni ushlab turadi, uxlaganini o‘zi uyg‘otolmaydi) |

@@ -42,14 +42,18 @@ Bepul limit tugaganda eng kam mehnat talab qiladigan yechim — mavjud serviceni
 1. **Billingni ulash:** Render → **Account Settings → Billing → Add Payment Method**.
 2. **Planni almashtirish:** servis sahifasi → **Settings → Instance Type** →
    **Starter ($7/oy)** → **Save**. (Starter: doim ishlaydi, uxlamaydi, SSH bor.)
-3. **Start Command:** Settings → **Start Command** = `python secure_bot.py`
+3. **Python versiyasi:** repoda `.python-version` (`3.11.11`) bor — uni o‘chirmang.
+   Render standart `3.14` da `pydantic-core` wheel‘i yo‘q va build
+   `error: metadata-generation-failed` bilan yiqiladi. Dashboard orqali
+   tuzatish uchun: Environment → `PYTHON_VERSION=3.11.11` (to‘liq versiya!).
+4. **Start Command:** Settings → **Start Command** = `python secure_bot.py`
    (standart `gunicorn your_application.wsgi` **ishlamaydi**).
-4. **Build Command:** `pip install -r requirements.txt`.
-5. **Health Check Path:** `/healthz` (ixtiyoriy, lekin tavsiya etiladi).
-6. **Environment:** `BOT_TOKEN` (`123456789:AA...` — `:` bilan!), `ACCESS_CODE=2008`,
+5. **Build Command:** `pip install -r requirements.txt`.
+6. **Health Check Path:** `/healthz` (ixtiyoriy, lekin tavsiya etiladi).
+7. **Environment:** `BOT_TOKEN` (`123456789:AA...` — `:` bilan!), `ACCESS_CODE=2008`,
    `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`. Kalit nomlarida bo'sh joy bo'lmasin.
-7. **Manual Deploy → Clear build cache & deploy**.
-8. **Logs** da quyidagilar chiqishi kerak:
+8. **Manual Deploy → Clear build cache & deploy**.
+9. **Logs** da quyidagilar chiqishi kerak:
 
    ```text
    HEALTH SERVER: 0.0.0.0:10000 tinglanmoqda

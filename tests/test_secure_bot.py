@@ -223,6 +223,16 @@ class DeploymentFilesTests(unittest.TestCase):
         self.assertTrue((base / "DEPLOY.md").is_file())
         self.assertTrue((base / "deploy" / "fly.toml").is_file())
 
+    def test_python_version_is_pinned_to_a_version_with_wheels(self):
+        # Render's default Python 3.14 has no pydantic-core wheel, so the build
+        # fails with "metadata-generation-failed". Keep 3.11/3.12 pinned here and
+        # keep the Docker image on the same minor version.
+        base = Path(pdfapp.BASE_DIR)
+        version = (base / ".python-version").read_text().strip()
+        self.assertRegex(version, r"^3\.(11|12)(\.\d+)?$")
+        dockerfile = (base / "Dockerfile").read_text()
+        self.assertIn(f"FROM python:{version.split('.')[0]}.{version.split('.')[1]}-", dockerfile)
+
 
 class FakeBot:
     def __init__(self, failures=0, error=None, username="ticketbot"):
